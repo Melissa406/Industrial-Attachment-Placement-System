@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Settings</title>
+  <link rel="stylesheet" href="../../styles/settings.css" type="text/css">
+
+</head>
+
+<body>
+
+  <div class="settings-container">
+
+    <div class="page-header">
+      <h2>Application Settings</h2>
+      <p>Manage the application period for student attachment placements.</p>
+    </div>
+
+    <div class="current-deadline">
+      <h4>Current Application Deadline</h4>
+      <p id="currentDeadline">
+        Loading current deadline...
+      </p>
+    </div>
+
+    <form id="deadlineForm">
+
+      <div class="form-group">
+        <label for="openingDate">
+          Application Opening Date
+        </label>
+
+        <input type="datetime-local" id="openingDate" name="opening_date">
+
+        <span class="help-text">
+          Set when students are allowed to start submitting applications.
+        </span>
+      </div>
+
+      <div class="form-group">
+        <label for="closingDate">
+          Application Closing Date and Time
+        </label>
+
+        <input type="datetime-local" id="closingDate" name="closing_date">
+
+        <span class="help-text">
+          Students will not be allowed to submit applications after this deadline.
+        </span>
+      </div>
+
+      <div id="message"></div>
+
+      <div class="form-actions">
+
+        <button type="reset" class="reset-btn">
+          Reset
+        </button>
+
+        <button type="submit" class="save-btn">
+          Update Deadline
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+  <script src="../../scripts/application_settings.js"></script>
+
+</body>
+
+</html>

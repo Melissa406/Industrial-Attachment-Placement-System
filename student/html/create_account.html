@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Creation</title>
+  <link rel="stylesheet" href="../../styles/login.css" type="text/css">
+</head>
+
+<body>
+  <div class="signup-container">
+
+    <div class="signup-box">
+
+      <div class="signup-header">
+        <h1>Sign Up</h1>
+        <p>Create an account</p>
+      </div>
+
+      <div class="message-success" id="success-message" hidden></div>
+
+      <form class="form-submission" id="create-account-form" action="../php/signup.php" method="POST">
+
+        <div class="signup-form-group">
+
+          <div class="email-container">
+            <label for="username">Username: </label>
+            <input type="email" id="username" name="username">
+            <span>
+              <img src="../../images/user-solid.png" class="user-icon">
+            </span>
+          </div>
+          <div class="error" id="username-error"></div>
+
+          <div class="password-container">
+            <label for="password">Password: </label>
+            <input type="password" id="original-password" class="password" name="password">
+
+            <span class="password-toggle">
+              <img src="../../images/eye-slash-solid.png" class="original-password-cover password-cover "
+                alt="Toggle password visibility">
+
+              <img src="../../images/eye-solid.png" class="login-password-cover password-show show-1"
+                alt="Show password">
+            </span>
+          </div>
+          <div class="error" id="original-password-error"></div>
+
+          <div class="password-container">
+            <label for="confirmPassword">Confirm Password: </label>
+            <input type="password" id="confirmPassword" name="confirmPassword" class="password">
+
+            <span class="password-toggle">
+              <img src="../../images/eye-slash-solid.png" class="password-confirmation-cover password-cover"
+                alt="Toggle password visibility">
+
+              <img src="../../images/eye-solid.png" class="login-password-cover password-show show-2"
+                alt="Show password">
+            </span>
+          </div>
+          <div class="error" id="confirmPassword-error"></div>
+
+          <label for="firstName">First Name:</label>
+          <input type="text" class="name" id="firstName" name="firstName">
+          <div class="error" id="firstName-error"></div>
+
+          <label for="surname">Surname: </label>
+          <input type="text" class="name" id="surname" name="surname">
+          <div class="error" id="surname-error"></div>
+
+        </div>
+
+        <button type="submit" class="login-button">Sign Up</button>
+
+        <p class="login">
+          Already have an account? <a href="login.html">Login</a>
+        </p>
+
+        <footer class="footer">
+          &copy; aas2026
+        </footer>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="../../scripts/signup.js"></script>
+
+</body>
+
+</html>

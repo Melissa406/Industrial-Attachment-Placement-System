@@ -1,0 +1,10 @@
+#database credentials
+student/php/db.php
+
+#private uploads
+private_uploads
+IAPS-private
+attachment_letters
+
+#editor files
+.vscode
