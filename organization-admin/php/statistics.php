@@ -65,7 +65,7 @@ try {
 
 <body>
   <div class="home-welcome" id="welcome-message">
-    <h2>Welcome Back</h2>
+    <h2>Welcome Back, Admin</h2>
     <p>Manage student applications and monitor your organization's placement activities.</p>
   </div>
 

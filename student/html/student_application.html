@@ -13,8 +13,6 @@
   <form class="container form-submission" id="application-form" action="../php/submit_application.php" method="POST"
     enctype="multipart/form-data">
 
-    <div class="success_messages" hidden></div>
-
     <h1 class="form-header">Attachment Application Form</h1>
 
     <p class="form-description">
@@ -224,8 +222,10 @@
 
     <div>
       <button type="submit" class="submit-btn" id="form-submit-button">Submit Application</button>
-      <button type="submit" class="clear-btn" id="clear-btn">Clear</button>
+      <button type="button" class="clear-btn" id="clear-btn">Clear</button>
     </div>
+
+    <div class="success_messages" hidden></div>
 
   </form>
 

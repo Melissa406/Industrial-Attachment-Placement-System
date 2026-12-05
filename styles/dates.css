@@ -18,9 +18,13 @@ body {
 
 html,
 body {
-  height: auto;
-  overflow-y: auto;
-  min-height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 .important-dates {

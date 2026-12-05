@@ -18,9 +18,13 @@ body {
 
 html,
 body {
-  height: auto;
-  overflow-y: auto;
-  min-height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 .container {
@@ -258,8 +262,21 @@ fieldset:last-of-type .student-info label {
 }
 
 .success_messages {
-  background-color: #fff;
-  color: #03432f;
+  width: 100%;
+  padding: 15px;
+  margin: 0 auto 20px;
+  border-radius: 7px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  background: #bbf7d0;
+  color: #064e3b;
+  border: 1px solid #86efac;
+  box-sizing: border-box;
+}
+
+.success_messages[hidden] {
+  display: none;
 }
 
 .success_message {
@@ -692,18 +709,13 @@ body.sidebar-collapsed .top-header {
 #page-frame,
 #pageFrame,
 #PageFrame {
-  /* width: 100%;
-  height: calc(100vh - 95px);
-  border: none;
-  display: block;
-  overflow: auto;
-  box-sizing: border-box; */
+
   width: 100%;
-  min-height: 642px;
-  height: 642px;
+  min-height: 0;
+  height: 100%;
   border: none;
   display: block;
-  overflow: auto;
+  box-sizing: border-box;
 }
 
 
@@ -712,7 +724,7 @@ body.sidebar-collapsed .top-header {
 .contact-container {
   width: 100%;
   height: 100%;
-  padding: 15px 20px;
+  padding: 25px 30px;
   margin: 0 auto;
   box-sizing: border-box;
   overflow: hidden;

@@ -197,7 +197,7 @@ try {
             } else if (institution.has_applied === true) {
               button.textContent = "Already Applied";
             } else if (institution.can_apply === false) {
-              button.textContent = "Awaiting Decisions";
+              button.textContent = "Already Applied";
             }
             else {
               button.textContent = "No Positions Available";

@@ -17,6 +17,17 @@ body {
   height: 100%;
 }
 
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
 .application-container {
   width: 100%;
   max-width: 1500px;

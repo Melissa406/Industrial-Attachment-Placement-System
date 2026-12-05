@@ -14,9 +14,14 @@ body {
   color: #1e293b;
   padding: 5px 20px;
   line-height: 1.5;
-  overflow-x: hidden;
-  overflow-y: auto;
   min-height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 body {

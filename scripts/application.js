@@ -371,17 +371,7 @@ function openOrganizationFrame() {
 
 }
 
-function backHome() {
-  const welcome = document.getElementById("welcome-message");
-  const docFrame = document.getElementById("page-frame");
-  if (!welcome || !docFrame) return;
-
-  welcome.style.display = "block";
-  docFrame.src = "about:blank";
-  docFrame.style.display = "none";
-}
-
-function setupClearButton(Form) {
+function setupClearButton() {
   const clearBtn = document.getElementById("clear-btn");
   if (!clearBtn) return;
 
@@ -410,7 +400,7 @@ function setupClearButton(Form) {
 function setupFormSubmit(Form) {
   if (!Form) return;
 
-  const successMessage = document.querySelector(".success_message");
+  const successMessage = document.querySelector(".success_messages");
   const submitBtn = Form.querySelector("[type='submit']");
 
   Form.addEventListener("submit", async function (event) {
@@ -429,8 +419,6 @@ function setupFormSubmit(Form) {
     if (validateForm() === false) {
       return;
     }
-
-    console.log("Form submission intercepted!");
 
     if (submitBtn) submitBtn.disabled = true;
 
@@ -746,7 +734,7 @@ function init() {
   if (document.getElementById("PageFrame")) {
     openOrganizationFrame();
   }
-  setupClearButton(Form);
+  setupClearButton();
   setupFormSubmit(Form);
 }
 

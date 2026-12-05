@@ -11,7 +11,7 @@ require_once __DIR__ . '/../../student/php/db.php';
 $search = trim($_GET['search'] ?? '');
 $university = $_GET['university'] ?? '';
 $organization = $_GET['organization'] ?? '';
-$status = $_GET['status'] ?? '';
+$appStatus = $_GET['status'] ?? '';
 
 
 $sql = "
@@ -22,42 +22,65 @@ $sql = "
         a.email,
         a.phone,
         a.institution_name,
-        i.name AS organization_name,
+        STRING_AGG(DISTINCT i.name, ', ') AS organization_name,
         a.course_name,
         a.year_of_study,
         a.submitted_at,
-        o.application_status
+        STRING_AGG(DISTINCT o.application_status, ', ') AS application_status
     FROM applications a
     INNER JOIN organization_application o
-    ON a.registration_number = a.registration_number
+    ON a.registration_number = o.registration_number
     INNER JOIN institutions i
         ON o.institution_id = i.institution_id
     WHERE(
-            a.registration_number ILIKE :search
-            OR a.first_name ILIKE :search
-            OR a.middle_name ILIKE :search
-            OR a.surname ILIKE :search
+            a.registration_number ILIKE ?
+            OR a.first_name ILIKE ?
+            OR a.middle_name ILIKE ?
+            OR a.surname ILIKE ?
         )
 ";
 
 $params = [
-  ':search' => "%$search%"
+  "%$search%",
+  "%$search%",
+  "%$search%",
+  "%$search%"
 ];
 
 if ($university !== '') {
   $sql .= " AND a.institution_name = :university";
-  $params[':university'] = $university;
+  $params[] = $university;
 }
 
 if ($organization !== '') {
-  $sql .= " AND a.institution_id = :organization";
-  $params[':organization'] = $organization;
+  $sql .= " AND EXISTS (
+              SELECT 1
+              FROM organization_application org_filter
+              WHERE org_filter.registration_number = a.registration_number
+              AND org_filter.institution_id = ?
+        )";
+
+  $params[] = $organization;
 }
 
-if ($status !== '') {
-  $sql .= " AND a.application_status = :status";
-  $params[':status'] = $status;
+if ($appStatus !== '') {
+  $sql .= " AND Exists(SELECT 1
+              FROM organization_application status_filter
+              WHERE status_filter.registration_number = a.registration_number
+              AND status_filter.application_status = ?)";
+  $params[] = $appStatus;
 }
+
+$sql .= "GROUP BY
+            a.registration_number,
+            a.first_name,
+            a.surname,
+            a.email,
+            a.phone,
+            a.institution_name,
+            a.course_name,
+            a.year_of_study,
+            a.submitted_at";
 
 $sql .= " ORDER BY a.submitted_at DESC";
 
@@ -175,9 +198,9 @@ foreach ($applications as $application) {
 
       <select name="status">
         <option value="">All Statuses</option>
-        <option value="pending" <?= $status === 'pending' ? 'selected' : '' ?>>Pending</option>
-        <option value="approved" <?= $status === 'approved' ? 'selected' : '' ?>>Approved</option>
-        <option value="rejected" <?= $status === 'rejected' ? 'selected' : '' ?>>Rejected</option>
+        <option value="pending" <?= $appStatus === 'pending' ? 'selected' : '' ?>>Pending</option>
+        <option value="approved" <?= $appStatus === 'approved' ? 'selected' : '' ?>>Approved</option>
+        <option value="rejected" <?= $appStatus === 'rejected' ? 'selected' : '' ?>>Rejected</option>
       </select>
 
       <button type="submit">Apply Filters</button>
@@ -196,7 +219,7 @@ foreach ($applications as $application) {
             <th>Registration Number</th>
             <th>Student Name</th>
             <th>University</th>
-            <th>Organization</th>
+            <th>Organizations</th>
             <th>Course</th>
             <th>Year of Study</th>
             <th>Date Submitted</th>
@@ -230,7 +253,7 @@ foreach ($applications as $application) {
                 </td>
 
                 <td>
-                  <?= htmlspecialchars(implode(',', array_column($application, 'organization_name'))) ?>
+                  <?= htmlspecialchars($application['organization_name']) ?>
                 </td>
 
                 <td>

@@ -17,12 +17,28 @@ if ($registrationNumber === '') {
 $sql = "
     SELECT
         a.*,
-        i.name AS organization_name
-    FROM applications a
-    INNER JOIN organization_application o
-    ON a.registration_number = a.registration_number
+        (
+        SELECT STRING_AGG(i.name || '(' || o.application_status || ')', ', '
+        ORDER BY i.name)
+    FROM organization_application o
     INNER JOIN institutions i
         ON o.institution_id = i.institution_id
+    WHERE o.registration_number = a.registration_number
+    AND o.round_id = (
+         SELECT MAX(o2.round_id)
+          FROM organization_application o2
+          WHERE o2.registration_number = a.registration_number
+          )
+    ) AS organization_details,
+    (SELECT STRING_AGG(DISTINCT o.application_status, ', ')
+     FROM organization_application o
+     WHERE o.registration_number = a.registration_number
+     AND o.round_id = (
+         SELECT MAX(o2.round_id)
+         FROM organization_application o2
+         WHERE o2.registration_number = a.registration_number
+     )) AS application_status
+    FROM applications a
     WHERE a.registration_number = :registration_number
 ";
 
@@ -89,7 +105,7 @@ if (!$application) {
     <h3>Attachment Preferences</h3>
 
     <p><strong>Organization:</strong>
-      <?= htmlspecialchars($application['organization_name']) ?></p>
+      <?= htmlspecialchars($application['organization_details']) ?></p>
 
     <p><strong>Duration:</strong>
       <?= htmlspecialchars($application['attachment_duration']) ?></p>
@@ -105,10 +121,9 @@ if (!$application) {
 
     <h3>Application Status</h3>
 
-    <p><?= htmlspecialchars($application['application_status']) ?></p>
     <p>
       <strong>Application Status:</strong>
-      <span class="status-badge status-<?= strtolower(htmlspecialchars($application['application_status'])) ?>">
+      <span class="status-badge ">
         <?= htmlspecialchars($application['application_status']) ?>
       </span>
     </p>

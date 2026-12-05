@@ -38,8 +38,6 @@ try {
             FROM applications a
             INNER JOIN organization_application o
             ON a.registration_number = o.registration_number
-            INNER JOIN institutions i
-            ON o.institution_id = i.institution_id
             WHERE o.institution_id = :institution_id
             AND LOWER(o.application_status)
                 IN ('approved', 'rejected')";
@@ -52,20 +50,25 @@ try {
 
     $sql .= "
             AND (
-                registration_number ILIKE :search
-                OR first_name ILIKE :search
-                OR surname ILIKE :search
-                OR email ILIKE :search
-                OR course_name ILIKE :search
+                a.registration_number ILIKE :search1
+                OR a.first_name ILIKE :search2
+                OR a.surname ILIKE :search3
+                OR a.email ILIKE :search4
+                OR a.course_name ILIKE :search5
             )";
 
-    $parameters[':search'] = '%' . $search . '%';
+    $searchValue = '%' . $search . '%';
+    $parameters[':search1'] = $searchValue;
+    $parameters[':search2'] = $searchValue;
+    $parameters[':search3'] = $searchValue;
+    $parameters[':search4'] = $searchValue;
+    $parameters[':search5'] = $searchValue;
   }
 
   if ($status !== 'all') {
 
     $sql .= "
-            AND LOWER(application_status) = :status";
+            AND LOWER(o.application_status) = :status";
 
     $parameters[':status'] = $status;
   }
@@ -145,7 +148,7 @@ try {
         Search
       </button>
 
-      <a href="decision_history.php"
+      <a href="application_decision_history.php"
         class="clear-filter">
         Clear
       </a>

@@ -35,8 +35,6 @@ try {
           FROM applications a
           INNER JOIN organization_application o
           ON a.registration_number = o.registration_number
-          INNER JOIN institutions i
-          ON o.institution_id = i.institution_id
           WHERE o.institution_id = :institution_id
           AND o.round_id = (
             SELECT MAX(ar.round_id)
@@ -51,25 +49,31 @@ try {
   if ($search !== '') {
     $sql .= '
          AND(
-           registration_number ILIKE :search
-           OR first_name ILIKE :search
-           OR middle_name ILIKE :search
-           OR surname ILIKE :search
-           OR email ILIKE :search
+           a.registration_number ILIKE :search1
+           OR a.first_name ILIKE :search2
+           OR a.middle_name ILIKE :search3
+           OR a.surname ILIKE :search4
+           OR a.email ILIKE :search5
          )';
 
-    $parameters[':search'] = '%' . $search . '%';
+    $searchValues = '%' . $search . '%';
+
+    $parameters[':search1'] = $searchValues;
+    $parameters[':search2'] = $searchValues;
+    $parameters[':search3'] = $searchValues;
+    $parameters[':search4'] = $searchValues;
+    $parameters[':search5'] = $searchValues;
   }
 
   if ($status != 'all') {
     $sql .= '
-         AND application_status = :status
+         AND o.application_status = :status
        ';
 
     $parameters[':status'] = $status;
   }
 
-  $sql .= ' ORDER BY registration_number DESC';
+  $sql .= ' ORDER BY a.registration_number DESC';
 
   $statement = $pdo->prepare($sql);
 
