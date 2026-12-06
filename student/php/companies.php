@@ -1,5 +1,9 @@
 <?php
 
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
+
 $allowedOrigin = "https://melissa406.github.io";
 
 if (isset($_SERVER['HTTP_ORIGIN']) &&
