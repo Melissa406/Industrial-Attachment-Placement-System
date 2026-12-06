@@ -1,4 +1,4 @@
-
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
 document.addEventListener("DOMContentLoaded", () => {
 
   const deadlineForm = document.getElementById("deadlineForm");
@@ -39,9 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     try {
 
-      const response = await fetch(
-        "../php/get_application_settings.php"
-      );
+      const response = await fetch(`${API_BASE_URL}/Admin/php/get_application_settings.php`);
 
       const result = await response.json();
 
@@ -116,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
       saveButton.textContent = "Updating...";
 
       const response = await fetch(
-        "../php/update_application_settings.php",
+        `${API_BASE_URL}/Admin/php/update_application_settings.php`,
         {
           method: "POST",
           body: formData
