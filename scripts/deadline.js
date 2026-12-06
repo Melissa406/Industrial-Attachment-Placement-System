@@ -1,3 +1,5 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 async function addTimer() {
   const daysElement = document.getElementById('days');
   const hoursElement = document.getElementById('hours');
@@ -6,7 +8,7 @@ async function addTimer() {
   const statusElement = document.getElementById('deadlineStatus');
 
   try {
-    const response = await fetch('../php/get_application_deadline.php');
+    const response = await fetch(`${API_BASE_URL}/student/php/get_application_deadline.php`);
 
     const result = await response.json();
 
