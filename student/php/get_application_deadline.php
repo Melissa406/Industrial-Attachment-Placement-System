@@ -1,4 +1,3 @@
-
 <?php
 
 $allowedOrigin = "https://melissa406.github.io";
@@ -17,6 +16,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
     http_response_code(204);
     exit;
 }
+
+session_set_cookie_params([
+    'lifetime' => 0,
+    'path' => '/',
+    'secure' => true,
+    'httponly' => true,
+    'samesite' => 'None'
+]);
+
 
 session_start();
 
