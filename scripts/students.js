@@ -102,7 +102,7 @@ function displayStudents(students) {
           <td>${escapeHTML(student.course_name)}</td>
           <td>${escapeHTML(student.year_of_study)}</td>
           <td>
-            <a href=`${API_BASE_URL}/Admin/php/edit_students.php?registration_number=${encodeURIComponent(student.registration_number)}` class="edit-button">
+            <a href=${API_BASE_URL}/Admin/php/edit_students.php?registration_number=${encodeURIComponent(student.registration_number)} class="edit-button">
               Edit
             </a>
           </td>
