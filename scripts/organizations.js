@@ -1,3 +1,5 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 import { getValue, showError, clearAllErrors, clearError } from './application.js'
 
 const industrySearch = document.getElementById("industryType");
@@ -32,7 +34,7 @@ if (industrySearch && organizationHeading && organizationResults) {
     formData.append("industry", industryName);
 
     try {
-      const url = "../php/fetch_organizations.php";
+      const url = `${API_BASE_URL}/Admin/php/fetch_organizations.php`;
       console.log("FormData industry:", formData.get("industry"));
 
       const response = await fetch(
@@ -177,7 +179,7 @@ if (organizationResults) {
 
       try {
 
-        const url = "../php/update_organizations.php";
+        const url = `${API_BASE_URL}/Admin/php/update_organizations.php`;
         const response = await fetch(url,
           {
             method: "POST",
@@ -303,7 +305,7 @@ if (addOrganizationForm) {
     }
     try {
 
-      const response = await fetch("../php/add_organizations.php", {
+      const response = await fetch(`${API_BASE_URL}/Admin/php/add_organizations.php`, {
         method: "POST",
         body: formData
       });
