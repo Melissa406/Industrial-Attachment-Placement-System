@@ -6,7 +6,11 @@ const institutionList = document.querySelector('.institution-list');
 try {
   async function isApplicationClosed() {
 
-    const response = await fetch(`${API_BASE_URL}/student/php/get_application_deadline.php`);
+    const response = await fetch(`${API_BASE_URL}/student/php/get_application_deadline.php`,
+                                 {
+                                   credentials: "include"
+                                 }
+                                );
 
     const result = await response.json();
 
@@ -36,7 +40,10 @@ try {
         const url = `${API_BASE_URL}/student/php/companies.php?industry=` +
           encodeURIComponent(selectedIndustry);
 
-        const response = await fetch(url);
+        const response = await fetch(url,
+                                     {
+                                       credentials: "include"
+                                     });
 
         if (!response.ok) {
           throw new Error("Failed to retrieve institutions");
