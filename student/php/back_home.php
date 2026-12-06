@@ -15,7 +15,7 @@ session_destroy();
 <body>
 
   <script>
-    window.top.location.replace("../../home.html");
+    window.top.location.replace("../../index.html");
   </script>
 
 </body>
