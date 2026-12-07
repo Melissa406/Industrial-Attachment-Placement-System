@@ -1,5 +1,5 @@
 #database credentials
-student/php/db.php
+student/php/db_local.php
 
 #private uploads
 private_uploads
