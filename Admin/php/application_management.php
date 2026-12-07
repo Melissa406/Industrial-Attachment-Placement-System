@@ -132,6 +132,7 @@ foreach ($applications as $application) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Application Management</title>
   <link rel="stylesheet" href="../../styles/application.css">
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>
