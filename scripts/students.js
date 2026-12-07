@@ -1,3 +1,5 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 import { getValue, clearAllErrors, showError } from "./application.js";
 
 const universitySelect = document.getElementById("student-search");
@@ -31,7 +33,7 @@ if (universitySelect && studentResults && universityHeading) {
     formData.append("university_id", universityId);
 
     try {
-      const url = "../php/fetch_students.php";
+      const url = `${API_BASE_URL}/Admin/php/fetch_students.php`;
 
       const response = await fetch(
         url,
@@ -100,7 +102,7 @@ function displayStudents(students) {
           <td>${escapeHTML(student.course_name)}</td>
           <td>${escapeHTML(student.year_of_study)}</td>
           <td>
-            <a href="../php/edit_students.php?registration_number=${encodeURIComponent(student.registration_number)}" class="edit-button">
+            <a href=${API_BASE_URL}/Admin/php/edit_students.php?registration_number=${encodeURIComponent(student.registration_number)} class="edit-button">
               Edit
             </a>
           </td>
@@ -220,7 +222,7 @@ function FormSubmit(form) {
         console.log("Target URL:", new URL("students.php", window.location.href).href);
 
         setTimeout(function () {
-          window.location.replace("https://localhost/Final%20Project/admin/php/students.php");
+          window.location.replace(`${API_BASE_URL}/admin/php/students.php`);
         }, 2000);
       }
       else if (result.trim() === 'failure') {

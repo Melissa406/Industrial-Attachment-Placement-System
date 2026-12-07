@@ -1,3 +1,5 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 function createAccount() {
 
   const passwords = document.querySelectorAll("input.password");
@@ -155,7 +157,7 @@ forms.forEach(function (form) {
             message.textContent = 'You have successfully logged in';
             message.hidden = false;
             setTimeout(function () {
-              window.location.href = "../php/dashboard.php";
+              window.location.href = `${API_BASE_URL}/student/php/dashboard.php`;
             }, 3000);
           } else if (result.trim() === 'loginFailure') {
             message.textContent = 'Invalid Login';
@@ -196,7 +198,7 @@ forms.forEach(function (form) {
             message.textContent = 'You have successfully logged in';
             message.hidden = false;
             setTimeout(function () {
-              window.location.href = "../php/dashboard.php";
+              window.location.href = `${API_BASE_URL}/Admin/php/dashboard.php`;
             }, 3000);
           } else if (result.trim() === 'loginFailure') {
             message.textContent = 'Invalid Login';
@@ -237,7 +239,7 @@ forms.forEach(function (form) {
             message.textContent = 'You have successfully logged in';
             message.hidden = false;
             setTimeout(function () {
-              window.location.href = "../php/dashboard.php";
+              window.location.href = `${API_BASE_URL}/organization-admin/php/dashboard.php`;
             }, 3000);
           } else if (result.trim() === 'loginFailure') {
             message.textContent = 'Invalid Login';

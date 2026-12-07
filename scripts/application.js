@@ -1,3 +1,5 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 const currentStudent = "<?php echo $_SESSION['username']; ?>";
 
 const previousStudent = sessionStorage.getItem("selection_owner");
@@ -438,7 +440,7 @@ function setupFormSubmit(Form) {
         displayMessage(result.message, "success");
 
         setTimeout(function () {
-          window.top.location.href = "../php/dashboard.php";
+          window.top.location.href = `${API_BASE_URL}/student/php/dashboard.php`;
         }, 2000);
       } else {
         displayMessage(result.message || "Application submission failed.", "error");
@@ -504,7 +506,7 @@ async function updateComplaintNotification() {
   if (!badge) return;
 
   try {
-    const response = await fetch("../php/complaint_notification_count.php");
+    const response = await fetch(`${API_BASE_URL}/Admin/php/complaint_notification_count.php`);
 
     const data = await response.json();
 
@@ -528,7 +530,7 @@ async function markComplaintNotificationsRead() {
 
   try {
 
-    const response = await fetch("../php/mark_complaints_read.php", {
+    const response = await fetch(`${API_BASE_URL}/Admin/php/mark_complaints_read.php`, {
       method: "POST"
     });
 
@@ -572,7 +574,7 @@ async function studentComplaintNotification() {
   if (!badge) return;
 
   try {
-    const response = await fetch("../php/student_notification_count.php");
+    const response = await fetch(`${API_BASE_URL}/student/php/student_notification_count.php`);
 
     if (!response.ok) {
       throw new Error("Unable to retrieve notifications");
@@ -594,7 +596,7 @@ async function markStudentComplaintNotificationsRead() {
 
   try {
 
-    const response = await fetch("../php/mark_as_read.php", {
+    const response = await fetch(`${API_BASE_URL}/student/php/mark_as_read.php`, {
       method: "POST"
     });
 
@@ -637,7 +639,7 @@ async function organizationComplaintNotification() {
   if (!badge) return;
 
   try {
-    const response = await fetch("../php/complaint_notification_count.php");
+    const response = await fetch(`${API_BASE_URL}/organization-admin/php/complaint_notification_count.php`);
 
     if (!response.ok) {
       throw new Error("Unable to retrieve notifications");
@@ -660,7 +662,7 @@ async function markOrganizationComplaintNotificationsRead() {
 
   try {
 
-    const response = await fetch("../php/marked_as_read.php", {
+    const response = await fetch(`${API_BASE_URL}/organization-admin/php/marked_as_read.php`, {
       method: "POST"
     });
 

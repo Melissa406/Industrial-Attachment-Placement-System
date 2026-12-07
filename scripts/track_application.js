@@ -1,3 +1,5 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 document.addEventListener("DOMContentLoaded", () => {
 
     const applicationContent = document.getElementById("application-content");
@@ -6,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         try {
 
-            const response = await fetch("../php/track_application.php");
+            const response = await fetch(`${API_BASE_URL}/student/php/track_application.php`);
 
             const result = await response.json();
 
@@ -382,7 +384,7 @@ document.addEventListener("DOMContentLoaded", () => {
             formData.append("organization_id", selectedApplicationId);
             formData.append("automatic", automatic ? "true" : "false");
 
-            const response = await fetch("../php/approved_organizations.php", {
+            const response = await fetch(`${API_BASE_URL}/student/php/approved_organizations.php`, {
                 method: "POST",
                 body: formData
             });

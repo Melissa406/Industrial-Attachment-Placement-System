@@ -1,10 +1,16 @@
+const API_BASE_URL = "https://industrial-attachment-placement-system-production.up.railway.app";
+
 const industry = document.getElementById('studyFields');
 const institutionList = document.querySelector('.institution-list');
 
 try {
   async function isApplicationClosed() {
 
-    const response = await fetch('../php/get_application_deadline.php');
+    const response = await fetch(`${API_BASE_URL}/student/php/get_application_deadline.php`,
+                                 {
+                                   credentials: "include"
+                                 }
+                                );
 
     const result = await response.json();
 
@@ -31,10 +37,13 @@ try {
 
         const applicationClosed = await isApplicationClosed();
 
-        const url = "../php/companies.php?industry=" +
+        const url = `${API_BASE_URL}/student/php/companies.php?industry=` +
           encodeURIComponent(selectedIndustry);
 
-        const response = await fetch(url);
+        const response = await fetch(url,
+                                     {
+                                       credentials: "include"
+                                     });
 
         if (!response.ok) {
           throw new Error("Failed to retrieve institutions");
