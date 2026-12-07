@@ -122,17 +122,12 @@ try {
 <html lang="en">
 
 <head>
-
   <meta charset="UTF-8">
-
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1.0">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Organization Profile</title>
-
   <link rel="stylesheet" href="../../styles/project.css">
   <link rel="stylesheet" href="../../styles/wefonts/fontawesome-free-7.3.1-web/fontawesome-free-7.3.1-web/css/all.min.css">
-
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>

@@ -222,5 +222,4 @@ ALTER TABLE applications
 ADD CONSTRAINT fk_applications_university
 FOREIGN KEY(university_id) REFERENCES universities(university_id);
 */
-select * from organization_application
-where registration_number = 'IN16/00090/23';
+select * from institutions;

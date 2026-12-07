@@ -15,10 +15,13 @@ if (!isset($_SESSION['institution_id'])) {
   <title>Institution Dashboard</title>
   <link rel="stylesheet" href="../../styles/project.css">
   <link rel="stylesheet" href="../../styles/wefonts/fontawesome-free-7.3.1-web/fontawesome-free-7.3.1-web/css/all.min.css">
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>
   <header class="top-header">
+
+    <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 
     <button class="menu-toggle" id="menuToggle">
       ☰

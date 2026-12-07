@@ -95,6 +95,7 @@ try {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Manage Applications</title>
   <link rel="stylesheet" href="../../styles/organization.css" type="text/css">
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>
