@@ -57,6 +57,7 @@ try {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>View Universities</title>
   <link rel="stylesheet" href="../../styles/university.css" type="text/css">
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>

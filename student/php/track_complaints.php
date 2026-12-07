@@ -79,6 +79,7 @@ $updateStmt->execute([
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Complaints</title>
   <link rel="stylesheet" href="../../styles/complaints.css">
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>

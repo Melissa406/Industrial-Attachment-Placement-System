@@ -62,6 +62,7 @@ if (!$application) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Application Details</title>
   <link rel="stylesheet" href="../../styles/application.css" type="text/css">
+  <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
 <body>

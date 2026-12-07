@@ -27,6 +27,8 @@ if (!isset($_SESSION['username']) || !isset($_SESSION['first_name']) || !isset($
 <body>
   <header class="top-header">
 
+    <img src="../../images/Education and Career Emblem.png" alt="logo" class="logo-image">
+
     <button class="menu-toggle" id="menuToggle">
       ☰
     </button>

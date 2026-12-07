@@ -371,6 +371,18 @@ button:focus-visible {
   transition: padding-left 0.3s ease;
 }
 
+.logo-image {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+  z-index: 1000;
+  margin: 0;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -394,6 +406,7 @@ body.sidebar-collapsed .top-header {
   position: static;
   flex-shrink: 0;
   cursor: pointer;
+  margin-left: -20px;
 }
 
 .header-right {
@@ -1734,8 +1747,6 @@ body.sidebar-collapsed .top-header {
 }
 
 /*organization notification*/
-
-/* NOTIFICATIONS PAGE */
 
 .notifications-container {
   padding: 30px;

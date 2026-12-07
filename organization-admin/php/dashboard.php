@@ -21,7 +21,7 @@ if (!isset($_SESSION['institution_id'])) {
 <body>
   <header class="top-header">
 
-    <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
+    <img src="../../images/Education and Career Emblem.png" alt="logo" class="logo-image">
 
     <button class="menu-toggle" id="menuToggle">
       ☰
