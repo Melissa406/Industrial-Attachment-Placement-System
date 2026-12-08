@@ -267,3 +267,199 @@ a:hover {
 .message-success[hidden] {
   display: none;
 }
+
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.signup-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.signup-box {
+  width: 100%;
+  max-width: 500px;
+  padding: 35px;
+  border-radius: 12px;
+}
+
+.signup-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.signup-header h1 {
+  font-size: 30px;
+}
+
+.signup-header p {
+  font-size: 16px;
+}
+
+.form-submission {
+  width: 100%;
+}
+
+.signup-form-group {
+  width: 100%;
+}
+
+.email-container,
+.password-container {
+  position: relative;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.email-container input,
+.password-container input,
+.signup-form-group input.name {
+  width: 100%;
+  min-width: 0;
+  height: 45px;
+  padding: 10px 40px 10px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.signup-form-group label {
+  display: block;
+  margin: 12px 0 6px;
+  font-size: 15px;
+}
+
+.email-container img,
+.password-container img {
+  max-width: 20px;
+  height: auto;
+  cursor: pointer;
+}
+
+.email-container span,
+.password-container span {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.error {
+  font-size: 13px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.login-button {
+  width: 100%;
+  min-height: 45px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.login {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+
+  .signup-container {
+    padding: 25px 15px;
+  }
+
+  .signup-box {
+    max-width: 450px;
+    padding: 30px 25px;
+  }
+
+  .signup-header h1 {
+    font-size: 27px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  .signup-container {
+    padding: 15px 12px;
+    align-items: flex-start;
+  }
+
+  .signup-box {
+    width: 100%;
+    max-width: 100%;
+    padding: 25px 18px;
+    border-radius: 10px;
+  }
+
+  .signup-header {
+    margin-bottom: 20px;
+  }
+
+  .signup-header h1 {
+    font-size: 24px;
+  }
+
+  .signup-header p {
+    font-size: 14px;
+  }
+
+  .signup-form-group label {
+    font-size: 14px;
+  }
+
+  .email-container input,
+  .password-container input,
+  .signup-form-group input.name {
+    height: 43px;
+    font-size: 15px;
+  }
+
+  .login-button {
+    min-height: 44px;
+    font-size: 15px;
+  }
+
+  .login {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+
+  .signup-box {
+    padding: 20px 12px;
+  }
+
+  .signup-header h1 {
+    font-size: 22px;
+  }
+
+  .email-container input,
+  .password-container input,
+  .signup-form-group input.name {
+    font-size: 14px;
+  }
+}
