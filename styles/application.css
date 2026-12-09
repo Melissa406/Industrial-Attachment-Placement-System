@@ -324,7 +324,155 @@ body::-webkit-scrollbar {
   }
 }
 
+@media screen and (max-width: 768px) {
+  .application-container {
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
 
+  .application-container > h2 {
+    font-size: 25px;
+  }
+
+  .application-container > p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .application-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 16px;
+  }
+
+  .stat-card h3 {
+    font-size: 14px;
+  }
+
+  .stat-card p {
+    font-size: 25px;
+  }
+
+  .application-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .application-filters input,
+  .application-filters select {
+    flex: 1 1 calc(50% - 12px);
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .application-filters button,
+  .application-filters a {
+    flex: 1 1 calc(50% - 12px);
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .application-table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .application-table-container table {
+    min-width: 1100px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .application-container {
+    width: 100%;
+    padding: 13px;
+    margin: 10px auto;
+    box-sizing: border-box;
+  }
+
+  .application-container > h2 {
+    font-size: 21px;
+  }
+
+  .application-container > p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .application-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stat-card {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .stat-card h3 {
+    font-size: 14px;
+  }
+
+  .stat-card p {
+    font-size: 23px;
+  }
+
+  .application-filters {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .application-filters input,
+  .application-filters select,
+  .application-filters button,
+  .application-filters a {
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 auto;
+    box-sizing: border-box;
+    font-size: 13px;
+  }
+
+  .application-filters button,
+  .application-filters a {
+    text-align: center;
+    padding: 11px;
+  }
+
+  .application-table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .application-table-container table {
+    min-width: 1100px;
+  }
+
+  .application-table-container th,
+  .application-table-container td {
+    padding: 9px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .view-details {
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+}
+
+
+/*view applications*/
 .application-details-container {
   width: 100%;
   max-width: 1100px;
@@ -483,25 +631,85 @@ textarea {
   border-radius: 5px;
 }
 
-@media (max-width: 650px) {
-  body {
-    padding: 12px;
-  }
-
+@media screen and (max-width: 768px) {
   .application-details-container {
-    padding: 17px;
+    width: 95%;
+    padding: 22px;
+    margin: 20px auto;
+    box-sizing: border-box;
   }
 
-  .application-h2 {
-    font-size: 21px;
+  .application-details-container h2 {
+    font-size: 25px;
+  }
+
+  .application-details-container h3 {
+    font-size: 19px;
   }
 
   .application-details-container p {
-    display: block;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .application-details-container a {
+    overflow-wrap: anywhere;
+  }
+
+  .back-button {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .application-details-container {
+    width: 100%;
+    padding: 14px;
+    margin: 10px auto;
+    box-sizing: border-box;
+  }
+
+  .application-details-container h2 {
+    font-size: 21px;
+    line-height: 1.3;
+  }
+
+  .application-details-container h3 {
+    font-size: 17px;
+    margin-top: 20px;
+  }
+
+  .application-details-container p {
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
   }
 
   .application-details-container p strong {
+    overflow-wrap: anywhere;
+  }
+
+  .status-badge {
+    display: inline-block;
+    max-width: 100%;
+    font-size: 11px;
+    padding: 5px 9px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+  }
+
+  .application-details-container a {
+    overflow-wrap: anywhere;
+  }
+
+  .back-button {
     display: block;
-    min-width: 0;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    margin-top: 18px;
+    box-sizing: border-box;
   }
 }

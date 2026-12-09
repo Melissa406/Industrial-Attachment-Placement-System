@@ -212,8 +212,132 @@ body {
   background: #047857;
 }
 
+@media screen and (max-width: 768px) {
+  .student-container {
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .page-heading h2 {
+    font-size: 25px;
+  }
+
+  .page-heading p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .universities {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .university-label {
+    font-size: 14px;
+  }
+
+  .studentSearch {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .students {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .universityHeading {
+    font-size: 20px;
+  }
+
+  .student-table {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .student-table table {
+    min-width: 650px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .student-container {
+    width: 100%;
+    margin: 10px auto;
+    padding: 13px;
+    box-sizing: border-box;
+  }
+
+  .page-heading h2 {
+    font-size: 21px;
+  }
+
+  .page-heading p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .universities {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+    width: 100%;
+  }
+
+  .university-label {
+    font-size: 13px;
+  }
+
+  .studentSearch {
+    width: 100%;
+    max-width: 100%;
+    padding: 11px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .students {
+    width: 100%;
+    margin-top: 18px;
+  }
+
+  .universityHeading {
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .student-table {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .student-table table {
+    min-width: 600px;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  .student-table > p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
 
 
+
+/*edit students*/
 .student-page {
   background: #fff;
   border: 1px solid #e2e8f0;
@@ -315,6 +439,104 @@ input:focus {
   background: #f1f5f9;
   border-color: #94a3b8;
 }
+
+@media screen and (max-width: 768px) {
+  .student-page {
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .form-header {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  .edit-students {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .edit-students label {
+    font-size: 14px;
+  }
+
+  .edit-students input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .edit-students .error {
+    font-size: 12px;
+  }
+
+  .edit-students .success_message {
+    grid-column: 1 / -1;
+  }
+
+  .edit-students .update-btn,
+  .edit-students .clear-btn {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .student-page {
+    width: 100%;
+    margin: 10px auto;
+    padding: 14px;
+    box-sizing: border-box;
+  }
+
+  .form-header {
+    font-size: 21px;
+    margin-bottom: 18px;
+  }
+
+  .edit-students {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .edit-students label {
+    font-size: 13px;
+  }
+
+  .edit-students input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .edit-students .error {
+    font-size: 11px;
+  }
+
+  .edit-students .success_message {
+    grid-column: 1;
+    font-size: 13px;
+  }
+
+  .edit-students .update-btn,
+  .edit-students .clear-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}
+
 
 
 /*view organizations*/
@@ -534,15 +756,119 @@ input:focus {
   font-size: 14px;
 }
 
-@media (max-width: 650px) {
+@media screen and (max-width: 768px) {
   .organization-container {
-    padding: 10px;
+    width: 95%;
+    padding: 22px;
+    box-sizing: border-box;
   }
 
-  .organizations {
-    padding: 15px;
+  .organization-container h1 {
+    font-size: 26px;
+  }
+
+  .page-description {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .organization-form {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .organization-form h3 {
+    font-size: 20px;
+  }
+
+  #edit-organization-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  #edit-organization-form .form-group {
+    min-width: 0;
+  }
+
+  #edit-organization-form input {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  #edit-organization-form .form-actions {
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    gap: 12px;
   }
 }
+
+@media screen and (max-width: 480px) {
+  .organization-container {
+    width: 100%;
+    padding: 14px;
+    margin: 10px auto;
+    box-sizing: border-box;
+  }
+
+  .organization-container h1 {
+    font-size: 22px;
+  }
+
+  .page-description {
+    font-size: 13px;
+  }
+
+  .organization-form {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .organization-form h3 {
+    font-size: 18px;
+  }
+
+  #edit-organization-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 13px;
+    width: 100%;
+  }
+
+  #edit-organization-form .form-group {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #edit-organization-form label {
+    font-size: 13px;
+  }
+
+  #edit-organization-form input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  #edit-organization-form .form-actions {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  #edit-organization-form .save-button,
+  #edit-organization-form .cancel-button {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+}
+
 
 /*add organization*/
 .organizations-container {
@@ -649,30 +975,122 @@ input:focus {
   color: #047857;
 }
 
-@media (max-width: 650px) {
-  .organization-container {
-    padding: 15px;
-    margin: 10px auto;
+@media screen and (max-width: 768px) {
+  .organizations-container {
+    width: 95%;
+    padding: 22px;
+    box-sizing: border-box;
+  }
+
+  .organizations-container h2 {
+    font-size: 25px;
+  }
+
+  .organizations-container > p {
+    font-size: 14px;
+    line-height: 1.5;
   }
 
   .organization-form {
+    width: 100%;
     padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .organization-form h3 {
+    font-size: 20px;
   }
 
   #add-organization-form {
-    grid-template-columns: 1fr;
-    gap: 17px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  #add-organization-form > div {
+    min-width: 0;
+  }
+
+  #add-organization-form input {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   #add-organization-form button,
   #form-message {
-    grid-column: 1;
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .organizations-container {
+    width: 100%;
+    padding: 14px;
+    margin: 10px auto;
+    box-sizing: border-box;
+  }
+
+  .organizations-container h2 {
+    font-size: 21px;
+  }
+
+  .organizations-container > p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .organization-form {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .organization-form h3 {
+    font-size: 18px;
+  }
+
+  #add-organization-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 13px;
+    width: 100%;
+  }
+
+  #add-organization-form > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #add-organization-form label {
+    font-size: 13px;
+  }
+
+  #add-organization-form input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    font-size: 13px;
+    box-sizing: border-box;
   }
 
   #add-organization-form button {
     width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  .error {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+
+  #form-message {
+    font-size: 13px;
+    overflow-wrap: anywhere;
   }
 }
+
 
 /*edit organizations*/
 .organization-container {

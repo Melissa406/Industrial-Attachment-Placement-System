@@ -146,3 +146,158 @@ body::-webkit-scrollbar {
   text-align: center;
   padding: 25px;
 }
+
+@media screen and (max-width: 768px) {
+  .important-dates {
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .dates-header h2 {
+    font-size: 25px;
+  }
+
+  .dates-header p {
+    font-size: 14px;
+  }
+
+  .date-form-container,
+  .existing-dates {
+    width: 100%;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+
+  #important-date-form {
+    width: 100%;
+  }
+
+  .form-group {
+    width: 100%;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .add-date-btn {
+    max-width: 100%;
+  }
+
+  .dates-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .dates-table {
+    min-width: 650px;
+  }
+
+  .dates-table th,
+  .dates-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .important-dates {
+    width: 100%;
+    margin: 10px auto;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  .dates-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .dates-header h2 {
+    font-size: 21px;
+  }
+
+  .dates-header p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .date-form-container,
+  .existing-dates {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+  }
+
+  .date-form-container h3,
+  .existing-dates h3 {
+    font-size: 18px;
+  }
+
+  #important-date-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .form-group {
+    width: 100%;
+  }
+
+  .form-group label {
+    font-size: 13px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 11px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .form-group textarea {
+    resize: vertical;
+  }
+
+  .add-date-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  .dates-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .dates-table {
+    min-width: 600px;
+  }
+
+  .dates-table th,
+  .dates-table td {
+    padding: 10px;
+    font-size: 12px;
+    white-space: normal;
+  }
+
+  .delete-date-btn {
+    padding: 9px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .empty-dates {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}

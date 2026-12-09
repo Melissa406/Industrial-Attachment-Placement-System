@@ -166,15 +166,105 @@ body::-webkit-scrollbar {
   background: #0d9488;
 }
 
-@media (max-width: 1100px) {
+@media screen and (max-width: 768px) {
+  .dashboard-overview {
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .overview-heading h2 {
+    font-size: 24px;
+  }
+
+  .overview-heading p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
   .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .card {
+    min-width: 0;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+
+  .card-top {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .card-icon {
+    font-size: 22px;
+  }
+
+  .card-label {
+    font-size: 12px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .card p {
+    font-size: 27px;
   }
 }
 
-@media (max-width: 650px) {
+@media screen and (max-width: 480px) {
+  .dashboard-overview {
+    width: 100%;
+    padding: 13px;
+    margin: 10px auto;
+    box-sizing: border-box;
+  }
+
+  .overview-heading h2 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .overview-heading p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
   .cards {
     grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  .card-top {
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .card-icon {
+    font-size: 20px;
+  }
+
+  .card-label {
+    font-size: 11px;
+  }
+
+  .card h3 {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .card p {
+    font-size: 24px;
   }
 }
 
@@ -342,21 +432,96 @@ body::-webkit-scrollbar {
   font-size: 14px;
 }
 
-@media (max-width: 600px) {
-  body {
-    padding: 15px;
-  }
 
-  .company-header h1 {
-    font-size: 23px;
-  }
+@media screen and (max-width: 768px) {
 
-  .selections {
-    max-width: 100%;
-    padding: 18px;
-  }
+    .company-header {
+        padding: 22px 20px;
+    }
 
-  .institution-list {
-    grid-template-columns: 1fr;
-  }
+    .company-header h1 {
+        font-size: 27px;
+    }
+
+    .company-header p {
+        font-size: 15px;
+    }
+
+    .selections {
+        padding: 0 20px;
+        max-width: 550px;
+    }
+
+    .institution-list {
+        padding: 0 20px 25px;
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(230px, 1fr)
+        );
+        gap: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .company-header {
+        padding: 18px 14px;
+        margin-bottom: 15px;
+    }
+
+    .company-header h1 {
+        font-size: 23px;
+    }
+
+    .company-header p {
+        font-size: 14px;
+    }
+
+    .selections {
+        padding: 0 14px;
+        margin-bottom: 22px;
+        gap: 8px;
+    }
+
+    .selections label {
+        font-size: 14px;
+    }
+
+    .study_fields {
+        min-height: 44px;
+        font-size: 14px;
+    }
+
+    .institution-list {
+        padding: 0 14px 20px;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .institution-list button {
+        min-height: 42px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+
+    .company-header {
+        padding: 15px 10px;
+    }
+
+    .company-header h1 {
+        font-size: 21px;
+    }
+
+    .company-header p {
+        font-size: 13px;
+    }
+
+    .selections {
+        padding: 0 10px;
+    }
+
+    .institution-list {
+        padding: 0 10px 20px;
+    }
 }

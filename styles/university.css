@@ -146,16 +146,91 @@ body::-webkit-scrollbar {
   font-size: 14px;
 }
 
-@media (max-width: 650px) {
-  body {
-    padding: 15px;
+@media screen and (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .university-heading {
+    font-size: 25px;
+  }
+
+  .search-box {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+  }
+
+  .table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #universityTable {
+    min-width: 850px;
+  }
+
+  #universityTable th,
+  #universityTable td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .view-btn {
+    white-space: nowrap;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    width: 100%;
+    margin: 10px auto;
+    padding: 13px;
+    box-sizing: border-box;
   }
 
   .university-heading {
     font-size: 21px;
+    line-height: 1.4;
   }
 
   .search-box {
-    max-width: 100%;
+    width: 100%;
+    padding: 11px;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #universityTable {
+    min-width: 800px;
+  }
+
+  #universityTable th,
+  #universityTable td {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .view-btn {
+    display: inline-block;
+    padding: 9px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .error-message,
+  .empty-message {
+    font-size: 13px;
+    line-height: 1.5;
   }
 }
