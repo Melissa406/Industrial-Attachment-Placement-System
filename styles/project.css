@@ -1290,6 +1290,7 @@ body.sidebar-collapsed .top-header {
   .welcome-message p {
     font-size: 10px;
   }
+
   .dashboard {
     padding-top: 60px;
   }
@@ -1337,8 +1338,8 @@ body.sidebar-collapsed .top-header {
   }
 
   .dashboard {
-  padding-top: 60px;
-}
+    padding-top: 60px;
+  }
 
   .dropdown-arrow {
     width: 5px;

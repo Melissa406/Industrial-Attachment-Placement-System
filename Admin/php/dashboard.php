@@ -19,6 +19,8 @@ if (!isset($_SESSION['username']) || !isset($_SESSION['first_name']) || !isset($
 <html>
 
 <head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Dashboard</title>
   <link rel="stylesheet" href="../../styles/project.css">
   <link rel="stylesheet" href="../../styles/wefonts/fontawesome-free-7.3.1-web/fontawesome-free-7.3.1-web/css/all.min.css" type="text/css">
