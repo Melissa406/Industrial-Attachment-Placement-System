@@ -386,23 +386,65 @@ body {
 
 @media screen and (max-width: 768px) {
 
+  .login-container {
+    padding: 60px 30px;
+  }
+
+  .login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+  }
+
   .signup-container {
-    padding: 25px 15px;
+    padding: 25px 20px;
   }
 
   .signup-box {
+    width: 100%;
     max-width: 450px;
-    padding: 30px 25px;
+    padding: 30px;
   }
 
   .signup-header h1 {
     font-size: 27px;
   }
+
+  .login-header h1 {
+    font-size: 27px;
+  }
+
+  .signup-form-group,
+  .form-group {
+    width: 100%;
+  }
+
+  .email-container,
+  .password-container {
+    width: 100%;
+  }
+
 }
 
 @media screen and (max-width: 480px) {
 
+  body {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  .login-container {
+    padding: 20px 15px;
+  }
+
+  .login-box {
+    width: 100%;
+    padding: 25px 20px;
+  }
+
   .signup-container {
+    width: 100%;
+    min-height: 100vh;
     padding: 15px 12px;
     align-items: flex-start;
   }
@@ -411,55 +453,158 @@ body {
     width: 100%;
     max-width: 100%;
     padding: 25px 18px;
-    border-radius: 10px;
   }
 
-  .signup-header {
-    margin-bottom: 20px;
-  }
-
-  .signup-header h1 {
+  .signup-header h1,
+  .login-header h1 {
     font-size: 24px;
   }
 
-  .signup-header p {
+  .signup-header p,
+  .login-header p {
     font-size: 14px;
+    margin-bottom: 20px;
   }
 
-  .signup-form-group label {
-    font-size: 14px;
+  .signup-form-group,
+  .form-group {
+    width: 100%;
+  }
+
+  .signup-form-group input,
+  .form-group input {
+    width: 100%;
+    min-width: 0;
+    font-size: 15px;
+  }
+
+  .email-container,
+  .password-container {
+    width: 100%;
   }
 
   .email-container input,
-  .password-container input,
-  .signup-form-group input.name {
-    height: 43px;
-    font-size: 15px;
+  .password-container input {
+    width: 100%;
+  }
+
+  .signup-form-group label,
+  .form-group label {
+    font-size: 14px;
   }
 
   .login-button {
-    min-height: 44px;
+    width: 100%;
     font-size: 15px;
+    padding: 12px;
   }
 
-  .login {
+  .login,
+  .create-account {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .footer {
     font-size: 13px;
   }
+
+  .reset-form {
+    margin-top: 30px;
+  }
+
+}
+
+@media screen and (max-width: 375px) {
+
+  .signup-container,
+  .login-container {
+    padding: 12px 10px;
+  }
+
+  .signup-box,
+  .login-box {
+    padding: 22px 15px;
+  }
+
+  .signup-header h1,
+  .login-header h1 {
+    font-size: 23px;
+  }
+
+  .signup-header p,
+  .login-header p {
+    font-size: 13px;
+  }
+
+  .signup-form-group input,
+  .form-group input {
+    font-size: 14px;
+  }
+
+  .login-button {
+    font-size: 14px;
+  }
+
 }
 
 @media screen and (max-width: 320px) {
 
+  .signup-box,
+  .login-box {
+    padding: 18px 12px;
+  }
+
+  .signup-header h1,
+  .login-header h1 {
+    font-size: 21px;
+  }
+
+  .signup-header p,
+  .login-header p {
+    font-size: 12px;
+  }
+
+  .signup-form-group label,
+  .form-group label {
+    font-size: 13px;
+  }
+
+  .signup-form-group input,
+  .form-group input {
+    font-size: 13px;
+    padding: 9px 10px;
+  }
+
+  .login-button {
+    font-size: 13px;
+    padding: 11px;
+  }
+
+  .footer {
+    font-size: 12px;
+  }
+
+}
+
+@media screen and (max-height: 600px) {
+
+  body {
+    align-items: flex-start;
+  }
+
+  .signup-container {
+    align-items: flex-start;
+  }
+
   .signup-box {
-    padding: 20px 12px;
+    margin-top: 15px;
+    margin-bottom: 15px;
   }
 
-  .signup-header h1 {
-    font-size: 22px;
+  .login-container {
+    padding-top: 25px;
+    padding-bottom: 25px;
   }
 
-  .email-container input,
-  .password-container input,
-  .signup-form-group input.name {
-    font-size: 14px;
-  }
 }

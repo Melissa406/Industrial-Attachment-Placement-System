@@ -166,110 +166,8 @@ body::-webkit-scrollbar {
   background: #0d9488;
 }
 
-@media screen and (max-width: 768px) {
-  .dashboard-overview {
-    width: 95%;
-    padding: 20px;
-    box-sizing: border-box;
-  }
 
-  .overview-heading h2 {
-    font-size: 24px;
-  }
-
-  .overview-heading p {
-    font-size: 14px;
-    line-height: 1.5;
-  }
-
-  .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-  }
-
-  .card {
-    min-width: 0;
-    padding: 18px;
-    box-sizing: border-box;
-  }
-
-  .card-top {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  .card-icon {
-    font-size: 22px;
-  }
-
-  .card-label {
-    font-size: 12px;
-  }
-
-  .card h3 {
-    font-size: 15px;
-    line-height: 1.4;
-  }
-
-  .card p {
-    font-size: 27px;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  .dashboard-overview {
-    width: 100%;
-    padding: 13px;
-    margin: 10px auto;
-    box-sizing: border-box;
-  }
-
-  .overview-heading h2 {
-    font-size: 20px;
-    line-height: 1.4;
-  }
-
-  .overview-heading p {
-    font-size: 13px;
-    line-height: 1.5;
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
-  .card {
-    width: 100%;
-    padding: 16px;
-    box-sizing: border-box;
-  }
-
-  .card-top {
-    justify-content: space-between;
-    gap: 8px;
-  }
-
-  .card-icon {
-    font-size: 20px;
-  }
-
-  .card-label {
-    font-size: 11px;
-  }
-
-  .card h3 {
-    font-size: 14px;
-    line-height: 1.4;
-  }
-
-  .card p {
-    font-size: 24px;
-  }
-}
-
-
-
+/*application details*/
 .application-details-container {
   width: 100%;
   max-width: 100%;
@@ -432,96 +330,387 @@ body::-webkit-scrollbar {
   font-size: 14px;
 }
 
-
 @media screen and (max-width: 768px) {
 
-    .company-header {
-        padding: 22px 20px;
-    }
+  body {
+    padding: 25px 15px;
+  }
 
-    .company-header h1 {
-        font-size: 27px;
-    }
+  /* Dashboard overview */
 
-    .company-header p {
-        font-size: 15px;
-    }
+  .dashboard-overview {
+    width: 100%;
+    padding: 15px;
+  }
 
-    .selections {
-        padding: 0 20px;
-        max-width: 550px;
-    }
+  .overview-heading {
+    padding: 25px;
+    gap: 15px;
+  }
 
-    .institution-list {
-        padding: 0 20px 25px;
-        grid-template-columns: repeat(
-            auto-fit,
-            minmax(230px, 1fr)
-        );
-        gap: 16px;
-    }
+  .overview-heading h2 {
+    font-size: 24px;
+  }
+
+  .overview-heading p {
+    font-size: 14px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .card {
+    padding: 18px;
+    min-width: 0;
+  }
+
+  .card-top {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .card-label {
+    font-size: 12px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+  }
+
+  .card p {
+    font-size: 27px;
+    overflow-wrap: anywhere;
+  }
+
+  /* Application details */
+
+  .application-details-container {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .company-header {
+    margin-bottom: 25px;
+  }
+
+  .company-header h1 {
+    font-size: 25px;
+  }
+
+  .company-header p {
+    font-size: 14px;
+  }
+
+  .selections {
+    width: 100%;
+    max-width: 550px;
+    padding: 20px;
+  }
+
+  .institution-list {
+    grid-template-columns: repeat(auto-fit,
+        minmax(230px, 1fr));
+    gap: 16px;
+  }
+
+  .institution-card {
+    padding: 20px;
+  }
 }
+
 
 @media screen and (max-width: 480px) {
 
-    .company-header {
-        padding: 18px 14px;
-        margin-bottom: 15px;
-    }
+  body {
+    padding: 15px 10px;
+    font-size: 14px;
+  }
 
-    .company-header h1 {
-        font-size: 23px;
-    }
+  /* Dashboard overview */
 
-    .company-header p {
-        font-size: 14px;
-    }
+  .dashboard-overview {
+    width: 100%;
+    padding: 10px;
+    margin: 0 auto;
+  }
 
-    .selections {
-        padding: 0 14px;
-        margin-bottom: 22px;
-        gap: 8px;
-    }
+  .overview-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+  }
 
-    .selections label {
-        font-size: 14px;
-    }
+  .overview-heading h2 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
 
-    .study_fields {
-        min-height: 44px;
-        font-size: 14px;
-    }
+  .overview-heading p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
 
-    .institution-list {
-        padding: 0 14px 20px;
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
 
-    .institution-list button {
-        min-height: 42px;
-    }
+  .card {
+    width: 100%;
+    min-height: 145px;
+    padding: 18px;
+  }
+
+  .card-top {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .card-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 19px;
+    flex-shrink: 0;
+  }
+
+  .card-label {
+    font-size: 11px;
+  }
+
+  .card h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    font-size: 24px;
+  }
+
+  /* Application details */
+
+  .application-details-container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .application-h2 {
+    font-size: 20px;
+  }
+
+  .application-h3 {
+    font-size: 13px;
+  }
+
+  .company-header {
+    margin-bottom: 20px;
+  }
+
+  .company-header h1 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .company-header p {
+    font-size: 13px;
+  }
+
+  .selections {
+    width: 100%;
+    max-width: 100%;
+    padding: 18px;
+    margin-bottom: 20px;
+  }
+
+  .selections label {
+    font-size: 13px;
+  }
+
+  .study_fields {
+    width: 100%;
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  .institution-list {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .institution-card {
+    width: 100%;
+    padding: 18px;
+    gap: 12px;
+  }
+
+  .institution-card h3 {
+    font-size: 17px;
+  }
+
+  .institution-card p {
+    font-size: 13px;
+  }
+
+  .apply-button,
+  .proceed-btn,
+  .selected-button,
+  .disabled-button {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+
+  body {
+    padding: 12px 8px;
+  }
+
+  .dashboard-overview {
+    padding: 8px;
+  }
+
+  .overview-heading {
+    padding: 17px;
+  }
+
+  .overview-heading h2 {
+    font-size: 19px;
+  }
+
+  .overview-heading p {
+    font-size: 12px;
+  }
+
+  .card {
+    padding: 15px;
+    min-height: 135px;
+  }
+
+  .card-label {
+    font-size: 10px;
+  }
+
+  .card h3 {
+    font-size: 13px;
+  }
+
+  .card p {
+    font-size: 22px;
+  }
+
+  .application-details-container {
+    padding: 8px;
+  }
+
+  .company-header h1 {
+    font-size: 20px;
+  }
+
+  .company-header p {
+    font-size: 12px;
+  }
+
+  .selections {
+    padding: 15px;
+  }
+
+  .institution-card {
+    padding: 15px;
+  }
+
+  .institution-card h3 {
+    font-size: 16px;
+  }
+
+  .institution-card p {
+    font-size: 12px;
+  }
 }
 
 @media screen and (max-width: 320px) {
 
-    .company-header {
-        padding: 15px 10px;
-    }
+  body {
+    padding: 10px 5px;
+  }
 
-    .company-header h1 {
-        font-size: 21px;
-    }
+  .dashboard-overview {
+    padding: 5px;
+  }
 
-    .company-header p {
-        font-size: 13px;
-    }
+  .overview-heading {
+    padding: 15px;
+  }
 
-    .selections {
-        padding: 0 10px;
-    }
+  .overview-heading h2 {
+    font-size: 17px;
+  }
 
-    .institution-list {
-        padding: 0 10px 20px;
-    }
+  .overview-heading p {
+    font-size: 11px;
+  }
+
+  .card {
+    padding: 13px;
+  }
+
+  .card-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 17px;
+  }
+
+  .card-label {
+    font-size: 9px;
+  }
+
+  .card h3 {
+    font-size: 12px;
+  }
+
+  .card p {
+    font-size: 20px;
+  }
+
+  .company-header h1 {
+    font-size: 18px;
+  }
+
+  .company-header p {
+    font-size: 11px;
+  }
+
+  .selections {
+    padding: 12px;
+  }
+
+  .study_fields {
+    font-size: 12px;
+  }
+
+  .institution-card {
+    padding: 13px;
+  }
+
+  .institution-card h3 {
+    font-size: 15px;
+  }
+
+  .institution-card p {
+    font-size: 12px;
+  }
+
+  .apply-button,
+  .proceed-btn,
+  .selected-button,
+  .disabled-button {
+    font-size: 12px;
+    padding: 10px;
+  }
 }
