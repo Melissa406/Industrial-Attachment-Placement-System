@@ -146,63 +146,48 @@ body::-webkit-scrollbar {
   font-size: 14px;
 }
 
+
 @media screen and (max-width: 768px) {
-  .container {
-    width: 95%;
-    padding: 20px;
-    box-sizing: border-box;
+  body {
+    padding: 20px 15px;
+    margin-top: 15px;
   }
 
   .university-heading {
-    font-size: 25px;
-  }
-
-  .search-box {
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin-bottom: 18px;
+    font-size: 23px;
   }
 
   .table-container {
-    width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
 
   #universityTable {
-    min-width: 850px;
-  }
-
-  #universityTable th,
-  #universityTable td {
-    padding: 12px;
-    font-size: 13px;
-  }
-
-  .view-btn {
-    white-space: nowrap;
+    min-width: 750px;
   }
 }
 
 @media screen and (max-width: 480px) {
+  body {
+    padding: 15px 10px;
+    margin-top: 10px;
+  }
+
   .container {
     width: 100%;
-    margin: 10px auto;
-    padding: 13px;
-    box-sizing: border-box;
   }
 
   .university-heading {
-    font-size: 21px;
-    line-height: 1.4;
+    font-size: 20px;
+    margin-bottom: 17px;
+    padding-bottom: 8px;
   }
 
   .search-box {
-    width: 100%;
-    padding: 11px;
+    max-width: 100%;
+    padding: 11px 12px;
+    margin-bottom: 17px;
     font-size: 13px;
-    box-sizing: border-box;
   }
 
   .table-container {
@@ -212,25 +197,81 @@ body::-webkit-scrollbar {
   }
 
   #universityTable {
-    min-width: 800px;
+    min-width: 700px;
   }
 
-  #universityTable th,
+  #universityTable th {
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+
   #universityTable td {
-    padding: 10px;
+    padding: 12px 10px;
     font-size: 12px;
   }
 
   .view-btn {
-    display: inline-block;
-    padding: 9px 12px;
-    font-size: 12px;
-    white-space: nowrap;
+    padding: 7px 10px;
+    font-size: 11px;
   }
 
-  .error-message,
   .empty-message {
+    padding: 20px !important;
+    font-size: 13px !important;
+  }
+
+  .error-message {
+    padding: 11px 12px;
     font-size: 13px;
-    line-height: 1.5;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .university-heading {
+    font-size: 18px;
+  }
+
+  .search-box {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  #universityTable {
+    min-width: 650px;
+  }
+
+  #universityTable th,
+  #universityTable td {
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  body {
+    padding: 10px 6px;
+  }
+
+  .university-heading {
+    font-size: 17px;
+  }
+
+  #universityTable {
+    min-width: 600px;
+  }
+
+  #universityTable th,
+  #universityTable td {
+    padding: 9px 7px;
+    font-size: 10px;
+  }
+
+  .view-btn {
+    padding: 6px 8px;
+    font-size: 10px;
   }
 }

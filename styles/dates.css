@@ -148,47 +148,24 @@ body::-webkit-scrollbar {
 }
 
 @media screen and (max-width: 768px) {
+  body {
+    padding: 25px 15px;
+  }
+
   .important-dates {
-    width: 95%;
     padding: 20px;
-    box-sizing: border-box;
-  }
-
-  .dates-header h2 {
-    font-size: 25px;
-  }
-
-  .dates-header p {
-    font-size: 14px;
   }
 
   .date-form-container,
   .existing-dates {
-    width: 100%;
-    padding: 18px;
-    box-sizing: border-box;
+    padding: 20px;
   }
 
-  #important-date-form {
-    width: 100%;
-  }
-
-  .form-group {
-    width: 100%;
-  }
-
-  .form-group input,
-  .form-group textarea {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .add-date-btn {
-    max-width: 100%;
+  .dates-header h2 {
+    font-size: 22px;
   }
 
   .dates-table-wrapper {
-    width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
@@ -196,58 +173,45 @@ body::-webkit-scrollbar {
   .dates-table {
     min-width: 650px;
   }
-
-  .dates-table th,
-  .dates-table td {
-    padding: 12px;
-    font-size: 13px;
-  }
 }
 
 @media screen and (max-width: 480px) {
+  body {
+    padding: 15px 10px;
+    font-size: 14px;
+  }
+
   .important-dates {
-    width: 100%;
-    margin: 10px auto;
     padding: 12px;
-    box-sizing: border-box;
   }
 
   .dates-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    margin-bottom: 18px;
   }
 
   .dates-header h2 {
-    font-size: 21px;
+    font-size: 20px;
   }
 
   .dates-header p {
     font-size: 13px;
-    line-height: 1.5;
   }
 
   .date-form-container,
   .existing-dates {
-    width: 100%;
-    padding: 14px;
+    padding: 15px;
     margin-bottom: 18px;
-    box-sizing: border-box;
+    border-radius: 9px;
   }
 
   .date-form-container h3,
   .existing-dates h3 {
-    font-size: 18px;
-  }
-
-  #important-date-form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+    font-size: 16px;
+    margin-bottom: 15px;
   }
 
   .form-group {
-    width: 100%;
+    margin-bottom: 15px;
   }
 
   .form-group label {
@@ -256,25 +220,17 @@ body::-webkit-scrollbar {
 
   .form-group input,
   .form-group textarea {
-    width: 100%;
-    padding: 11px;
+    padding: 10px;
     font-size: 13px;
-    box-sizing: border-box;
-  }
-
-  .form-group textarea {
-    resize: vertical;
   }
 
   .add-date-btn {
     width: 100%;
-    padding: 12px;
-    font-size: 14px;
-    box-sizing: border-box;
+    padding: 11px 15px;
+    font-size: 13px;
   }
 
   .dates-table-wrapper {
-    width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
@@ -285,19 +241,97 @@ body::-webkit-scrollbar {
 
   .dates-table th,
   .dates-table td {
-    padding: 10px;
+    padding: 11px 9px;
     font-size: 12px;
-    white-space: normal;
   }
 
   .delete-date-btn {
-    padding: 9px 12px;
-    font-size: 12px;
-    white-space: nowrap;
+    padding: 7px 10px;
+    font-size: 11px;
   }
 
   .empty-dates {
+    padding: 18px;
     font-size: 13px;
-    line-height: 1.5;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .important-dates {
+    padding: 9px;
+  }
+
+  .dates-header h2 {
+    font-size: 18px;
+  }
+
+  .date-form-container,
+  .existing-dates {
+    padding: 12px;
+  }
+
+  .date-form-container h3,
+  .existing-dates h3 {
+    font-size: 15px;
+  }
+
+  .dates-table {
+    min-width: 550px;
+  }
+
+  .dates-table th,
+  .dates-table td {
+    padding: 9px 8px;
+    font-size: 11px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  body {
+    padding: 10px 5px;
+  }
+
+  .important-dates {
+    padding: 7px;
+  }
+
+  .dates-header h2 {
+    font-size: 17px;
+  }
+
+  .dates-header p {
+    font-size: 12px;
+  }
+
+  .date-form-container,
+  .existing-dates {
+    padding: 10px;
+  }
+
+  .date-form-container h3,
+  .existing-dates h3 {
+    font-size: 14px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 12px;
+    padding: 9px;
+  }
+
+  .add-date-btn {
+    font-size: 12px;
+  }
+
+  .dates-table {
+    min-width: 500px;
   }
 }

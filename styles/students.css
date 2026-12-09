@@ -442,98 +442,111 @@ input:focus {
 
 @media screen and (max-width: 768px) {
   .student-page {
-    width: 95%;
-    padding: 20px;
-    box-sizing: border-box;
+    max-width: 100%;
+    padding: 30px;
   }
 
   .form-header {
-    font-size: 25px;
-    text-align: center;
+    font-size: 24px;
   }
 
-  .edit-students {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    width: 100%;
-    box-sizing: border-box;
+  .update-btn {
+    padding: 0 25%;
   }
 
-  .edit-students label {
-    font-size: 14px;
-  }
-
-  .edit-students input {
-    width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-  }
-
-  .edit-students .error {
-    font-size: 12px;
-  }
-
-  .edit-students .success_message {
-    grid-column: 1 / -1;
-  }
-
-  .edit-students .update-btn,
-  .edit-students .clear-btn {
-    width: 100%;
-    box-sizing: border-box;
-    text-align: center;
+  .clear-btn {
+    padding: 12px 25px;
   }
 }
 
 @media screen and (max-width: 480px) {
   .student-page {
     width: 100%;
-    margin: 10px auto;
-    padding: 14px;
-    box-sizing: border-box;
+    height: auto;
+    padding: 22px 18px;
+    border-radius: 10px;
   }
 
   .form-header {
     font-size: 21px;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
   }
 
-  .edit-students {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;
-    width: 100%;
+  label {
+    font-size: 12px;
   }
 
-  .edit-students label {
+  input {
+    height: 42px;
     font-size: 13px;
+    padding: 9px 10px;
   }
 
-  .edit-students input {
-    width: 100%;
-    min-width: 0;
-    padding: 11px;
+  .update-btn,
+  .clear-btn {
+    min-height: 42px;
+    margin-top: 15px;
     font-size: 13px;
-    box-sizing: border-box;
+    padding: 10px 18px;
   }
 
-  .edit-students .error {
+  .update-btn {
+    padding: 0 15px;
+    margin-right: 5px;
+  }
+
+  .clear-btn {
+    min-width: 90px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .student-page {
+    padding: 18px 14px;
+  }
+
+  .form-header {
+    font-size: 19px;
+  }
+
+  input {
+    height: 40px;
+    font-size: 12px;
+  }
+
+  .update-btn,
+  .clear-btn {
+    font-size: 12px;
+    padding: 10px 13px;
+  }
+
+  .clear-btn {
+    min-width: 80px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .student-page {
+    padding: 15px 11px;
+  }
+
+  .form-header {
+    font-size: 17px;
+  }
+
+  .update-btn,
+  .clear-btn {
+    min-height: 40px;
+    padding: 9px 10px;
     font-size: 11px;
   }
 
-  .edit-students .success_message {
-    grid-column: 1;
-    font-size: 13px;
+  .update-btn {
+    margin-right: 3px;
   }
 
-  .edit-students .update-btn,
-  .edit-students .clear-btn {
-    width: 100%;
-    padding: 12px;
-    font-size: 14px;
-    text-align: center;
-    box-sizing: border-box;
+  .clear-btn {
+    min-width: 70px;
   }
 }
 
@@ -756,119 +769,147 @@ input:focus {
   font-size: 14px;
 }
 
+
 @media screen and (max-width: 768px) {
-  .organization-container {
-    width: 95%;
+  .organization-container > h1 {
+    font-size: 23px;
+  }
+
+  .industry-container {
     padding: 22px;
-    box-sizing: border-box;
-  }
-
-  .organization-container h1 {
-    font-size: 26px;
-  }
-
-  .page-description {
-    font-size: 14px;
-    line-height: 1.5;
-  }
-
-  .organization-form {
-    width: 100%;
-    padding: 20px;
-    box-sizing: border-box;
-  }
-
-  .organization-form h3 {
-    font-size: 20px;
-  }
-
-  #edit-organization-form {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
-  }
-
-  #edit-organization-form .form-group {
-    min-width: 0;
-  }
-
-  #edit-organization-form input {
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-  }
-
-  #edit-organization-form .form-actions {
-    grid-column: 1 / -1;
-    flex-wrap: wrap;
     gap: 12px;
+  }
+
+  .industry-type {
+    max-width: 100%;
+  }
+
+  .organizations {
+    padding: 22px;
+  }
+
+  .organization-table {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .organization-table table {
+    min-width: 950px;
   }
 }
 
 @media screen and (max-width: 480px) {
-  .organization-container {
-    width: 100%;
-    padding: 14px;
-    margin: 10px auto;
-    box-sizing: border-box;
+  .organization-container > h1 {
+    font-size: 20px;
+    margin-bottom: 18px;
   }
 
-  .organization-container h1 {
-    font-size: 22px;
+  .organization-header h2 {
+    font-size: 17px;
   }
 
-  .page-description {
-    font-size: 13px;
-  }
-
-  .organization-form {
-    width: 100%;
-    padding: 15px;
-    box-sizing: border-box;
-  }
-
-  .organization-form h3 {
-    font-size: 18px;
-  }
-
-  #edit-organization-form {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 13px;
-    width: 100%;
-  }
-
-  #edit-organization-form .form-group {
-    width: 100%;
-    min-width: 0;
-  }
-
-  #edit-organization-form label {
-    font-size: 13px;
-  }
-
-  #edit-organization-form input {
-    width: 100%;
-    min-width: 0;
-    padding: 11px;
-    font-size: 13px;
-    box-sizing: border-box;
-  }
-
-  #edit-organization-form .form-actions {
-    display: flex;
+  .industry-container {
     flex-direction: column;
-    width: 100%;
+    align-items: stretch;
+    padding: 18px;
     gap: 10px;
   }
 
-  #edit-organization-form .save-button,
-  #edit-organization-form .cancel-button {
+  .industry-container label {
+    font-size: 13px;
+    white-space: normal;
+  }
+
+  .industry-type {
     width: 100%;
+    max-width: 100%;
     padding: 12px;
-    box-sizing: border-box;
+    font-size: 13px;
+  }
+
+  .organizations {
+    padding: 15px;
+  }
+
+  #organization-heading {
+    font-size: 17px;
+    margin-bottom: 15px;
+  }
+
+  .organization-table {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .organization-table table {
+    min-width: 950px;
+  }
+
+  .organization-table th,
+  .organization-table td {
+    padding: 11px 9px;
+    font-size: 11px;
+  }
+
+  .organization-table button {
+    padding: 7px 9px;
+    font-size: 10px;
   }
 }
 
+@media screen and (max-width: 375px) {
+  .organization-container > h1 {
+    font-size: 18px;
+  }
+
+  .organization-header h2 {
+    font-size: 16px;
+  }
+
+  .industry-container {
+    padding: 14px;
+  }
+
+  .organizations {
+    padding: 12px;
+  }
+
+  #organization-heading {
+    font-size: 15px;
+  }
+
+  .organization-table table {
+    min-width: 900px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .organization-container > h1 {
+    font-size: 17px;
+  }
+
+  .industry-container {
+    padding: 12px;
+  }
+
+  .industry-type {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .organizations {
+    padding: 10px;
+  }
+
+  #organization-heading {
+    font-size: 14px;
+  }
+
+  .organization-table table {
+    min-width: 850px;
+  }
+}
 
 /*add organization*/
 .organizations-container {
@@ -975,59 +1016,33 @@ input:focus {
   color: #047857;
 }
 
-@media screen and (max-width: 768px) {
+
+@media (max-width: 768px) {
   .organizations-container {
-    width: 95%;
-    padding: 22px;
-    box-sizing: border-box;
+    padding: 20px;
   }
 
   .organizations-container h2 {
-    font-size: 25px;
+    font-size: 24px;
   }
 
   .organizations-container > p {
-    font-size: 14px;
-    line-height: 1.5;
-  }
-
-  .organization-form {
-    width: 100%;
-    padding: 20px;
-    box-sizing: border-box;
-  }
-
-  .organization-form h3 {
-    font-size: 20px;
+    margin-bottom: 22px;
   }
 
   #add-organization-form {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px;
+    gap: 18px;
   }
 
-  #add-organization-form > div {
-    min-width: 0;
-  }
-
-  #add-organization-form input {
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-  }
-
-  #add-organization-form button,
-  #form-message {
-    grid-column: 1 / -1;
+  .organization-form h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
   }
 }
 
-@media screen and (max-width: 480px) {
+@media (max-width: 480px) {
   .organizations-container {
-    width: 100%;
-    padding: 14px;
-    margin: 10px auto;
-    box-sizing: border-box;
+    padding: 15px;
   }
 
   .organizations-container h2 {
@@ -1036,29 +1051,18 @@ input:focus {
 
   .organizations-container > p {
     font-size: 13px;
-    line-height: 1.5;
-  }
-
-  .organization-form {
-    width: 100%;
-    padding: 15px;
-    box-sizing: border-box;
+    margin-bottom: 20px;
   }
 
   .organization-form h3 {
-    font-size: 18px;
+    font-size: 17px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
   }
 
   #add-organization-form {
-    display: grid;
     grid-template-columns: 1fr;
-    gap: 13px;
-    width: 100%;
-  }
-
-  #add-organization-form > div {
-    width: 100%;
-    min-width: 0;
+    gap: 16px;
   }
 
   #add-organization-form label {
@@ -1066,31 +1070,82 @@ input:focus {
   }
 
   #add-organization-form input {
-    width: 100%;
-    min-width: 0;
-    padding: 11px;
-    font-size: 13px;
-    box-sizing: border-box;
+    height: 42px;
+    font-size: 14px;
   }
 
   #add-organization-form button {
     width: 100%;
-    padding: 12px;
-    font-size: 14px;
-    box-sizing: border-box;
-  }
-
-  .error {
-    font-size: 11px;
-    overflow-wrap: anywhere;
+    min-width: unset;
+    justify-self: stretch;
+    padding: 12px 15px;
+    margin-top: 3px;
   }
 
   #form-message {
     font-size: 13px;
-    overflow-wrap: anywhere;
   }
 }
 
+@media (max-width: 375px) {
+  .organizations-container {
+    padding: 12px;
+  }
+
+  .organizations-container h2 {
+    font-size: 19px;
+  }
+
+  .organization-form h3 {
+    font-size: 16px;
+  }
+
+  #add-organization-form {
+    gap: 14px;
+  }
+
+  #add-organization-form input {
+    height: 40px;
+    padding: 9px 11px;
+    font-size: 13px;
+  }
+
+  #add-organization-form button {
+    font-size: 13px;
+    padding: 11px;
+  }
+}
+
+@media (max-width: 320px) {
+  .organizations-container {
+    padding: 10px;
+  }
+
+  .organizations-container h2 {
+    font-size: 18px;
+  }
+
+  .organizations-container > p {
+    font-size: 12px;
+  }
+
+  .organization-form h3 {
+    font-size: 15px;
+  }
+
+  #add-organization-form label {
+    font-size: 12px;
+  }
+
+  #add-organization-form input {
+    height: 38px;
+    font-size: 12px;
+  }
+
+  #add-organization-form button {
+    font-size: 12px;
+  }
+}
 
 /*edit organizations*/
 .organization-container {

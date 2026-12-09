@@ -331,11 +331,11 @@ body::-webkit-scrollbar {
     box-sizing: border-box;
   }
 
-  .application-container > h2 {
+  .application-container>h2 {
     font-size: 25px;
   }
 
-  .application-container > p {
+  .application-container>p {
     font-size: 14px;
     line-height: 1.5;
   }
@@ -397,11 +397,11 @@ body::-webkit-scrollbar {
     box-sizing: border-box;
   }
 
-  .application-container > h2 {
+  .application-container>h2 {
     font-size: 21px;
   }
 
-  .application-container > p {
+  .application-container>p {
     font-size: 13px;
     line-height: 1.5;
   }
@@ -631,85 +631,155 @@ textarea {
   border-radius: 5px;
 }
 
-@media screen and (max-width: 768px) {
+@media (max-width: 768px) {
   .application-details-container {
-    width: 95%;
     padding: 22px;
-    margin: 20px auto;
-    box-sizing: border-box;
   }
 
   .application-details-container h2 {
-    font-size: 25px;
+    font-size: 23px;
   }
 
   .application-details-container h3 {
-    font-size: 19px;
-  }
-
-  .application-details-container p {
-    font-size: 14px;
-    line-height: 1.6;
-    overflow-wrap: anywhere;
-  }
-
-  .application-details-container a {
-    overflow-wrap: anywhere;
-  }
-
-  .back-button {
-    max-width: 100%;
-    box-sizing: border-box;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  .application-details-container {
-    width: 100%;
-    padding: 14px;
-    margin: 10px auto;
-    box-sizing: border-box;
-  }
-
-  .application-details-container h2 {
-    font-size: 21px;
-    line-height: 1.3;
-  }
-
-  .application-details-container h3 {
-    font-size: 17px;
-    margin-top: 20px;
+    font-size: 16px;
+    margin-top: 23px;
   }
 
   .application-details-container p {
     font-size: 13px;
-    line-height: 1.6;
-    overflow-wrap: anywhere;
+    padding: 10px 12px;
   }
 
   .application-details-container p strong {
-    overflow-wrap: anywhere;
+    min-width: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .application-details-container {
+    padding: 15px;
+    border-radius: 9px;
+  }
+
+  .application-details-container h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+  }
+
+  .application-details-container h3 {
+    font-size: 15px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    padding: 9px 11px;
+  }
+
+  .application-details-container p {
+    display: block;
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .application-details-container p strong {
+    display: block;
+    min-width: 0;
+    margin-bottom: 3px;
   }
 
   .status-badge {
-    display: inline-block;
-    max-width: 100%;
+    padding: 5px 10px;
     font-size: 11px;
-    padding: 5px 9px;
-    box-sizing: border-box;
-    overflow-wrap: anywhere;
   }
 
-  .application-details-container a {
+  .application-details-container p a {
+    display: inline-block;
+    margin-top: 3px;
+    padding: 5px 8px;
+    font-size: 12px;
     overflow-wrap: anywhere;
   }
 
   .back-button {
-    display: block;
     width: 100%;
     text-align: center;
+    margin-top: 20px;
+    padding: 11px 15px;
+    font-size: 13px;
+  }
+
+  .approve-btn,
+  .reject-btn {
+    width: 100%;
+    margin: 8px 0;
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  textarea {
+    width: 100%;
+    max-width: 100%;
+    font-size: 13px;
+  }
+
+  .success-message,
+  .error-message {
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 375px) {
+  .application-details-container {
     padding: 12px;
-    margin-top: 18px;
-    box-sizing: border-box;
+  }
+
+  .application-details-container h2 {
+    font-size: 18px;
+  }
+
+  .application-details-container h3 {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .application-details-container p {
+    padding: 9px;
+    font-size: 11px;
+  }
+
+  .application-details-container p a {
+    font-size: 11px;
+  }
+
+  .status-badge {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 320px) {
+  .application-details-container {
+    padding: 10px;
+  }
+
+  .application-details-container h2 {
+    font-size: 17px;
+  }
+
+  .application-details-container h3 {
+    font-size: 13px;
+  }
+
+  .application-details-container p {
+    font-size: 10px;
+    padding: 8px;
+  }
+
+  .approve-btn,
+  .reject-btn,
+  .back-button {
+    font-size: 12px;
   }
 }
