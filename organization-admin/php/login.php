@@ -3,27 +3,27 @@
 $allowedOrigin = "https://melissa406.github.io";
 
 if (
-    isset($_SERVER['HTTP_ORIGIN']) &&
-    $_SERVER['HTTP_ORIGIN'] === $allowedOrigin
+  isset($_SERVER['HTTP_ORIGIN']) &&
+  $_SERVER['HTTP_ORIGIN'] === $allowedOrigin
 ) {
-    header("Access-Control-Allow-Origin: $allowedOrigin");
-    header("Access-Control-Allow-Credentials: true");
+  header("Access-Control-Allow-Origin: $allowedOrigin");
+  header("Access-Control-Allow-Credentials: true");
 }
 
 header("Access-Control-Allow-Methods: POST, OPTIONS");
 header("Access-Control-Allow-Headers: Content-Type");
 
 if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(204);
-    exit;
+  http_response_code(204);
+  exit;
 }
 
 session_set_cookie_params([
-    'lifetime' => 0,
-    'path' => '/',
-    'secure' => true,
-    'httponly' => true,
-    'samesite' => 'None'
+  'lifetime' => 0,
+  'path' => '/',
+  'secure' => true,
+  'httponly' => true,
+  'samesite' => 'None'
 ]);
 
 
@@ -33,7 +33,6 @@ session_start();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   try {
-    error_log('server error: ' . $_SERVER['REQUEST_METHOD']);
     $username = trim($_POST['username']);
     $password = $_POST['password'];
 
@@ -41,7 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       exit('please enter your username and password');
     }
 
-    $sql = 'SELECT username, password, institution_id FROM organization_admin WHERE username = :username';
+    $sql = 'SELECT username, password, institution_id, name FROM organization_admin WHERE username = :username';
 
     $statement = $pdo->prepare($sql);
 
@@ -56,6 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
       $_SESSION['username'] = $result['username'];
       $_SESSION['institution_id'] = $result['institution_id'];
+      $_SESSION['name'] = $result['name'];
 
       echo 'loginSuccess';
       exit();
@@ -63,8 +63,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       echo 'loginFailure';
       exit();
     }
-  } catch (PDOException $e) {
-    error_log('Database Error: ' . $e);
+  } catch (Throwable $e) {
+    error_log('Database Error: ' . $e->getMessage());
   }
 } else {
   http_response_code(405);

@@ -1,6 +1,8 @@
 <?php
 session_start();
 
+$name = $_SESSION['name'] ?? '';
+
 if (!isset($_SESSION['institution_id'])) {
   header('location: ../html/login.html');
   exit();
@@ -30,7 +32,7 @@ if (!isset($_SESSION['institution_id'])) {
     </button>
 
     <div class="logo">
-      IAPS Admin Dashboard
+      <?php echo htmlspecialchars($name); ?> Dashboard
     </div>
 
     <div class="header-actions">

@@ -19,7 +19,7 @@ if (!isset($_SESSION['username']) || !isset($_SESSION['first_name']) || !isset($
 <html>
 
 <head>
-   <meta charset="UTF-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Dashboard</title>
   <link rel="stylesheet" href="../../styles/project.css">
@@ -27,7 +27,7 @@ if (!isset($_SESSION['username']) || !isset($_SESSION['first_name']) || !isset($
   <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
-<body>
+<body class="system-admin-page">
   <header class="top-header">
 
     <img src="../../images/Education and Career Emblem.png" alt="logo" class="logo-image">
@@ -167,8 +167,7 @@ if (!isset($_SESSION['username']) || !isset($_SESSION['first_name']) || !isset($
 
     <div class="main-content" id="main-content">
 
-      <iframe id="pageFrame" name="page-frame" title="Student Application"
-        style="display: block; background-color: #f3f4f6; width: 100%; border: none;" frameborder="0" src="dashboard_overview.php">
+      <iframe id="pageFrame" name="page-frame" title="Student Application" src="dashboard_overview.php">
       </iframe>
     </div>
 

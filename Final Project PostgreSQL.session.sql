@@ -222,4 +222,5 @@ ALTER TABLE applications
 ADD CONSTRAINT fk_applications_university
 FOREIGN KEY(university_id) REFERENCES universities(university_id);
 */
-select * from institutions;
+
+SELECT * FROM institutions;
