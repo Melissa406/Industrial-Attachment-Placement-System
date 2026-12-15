@@ -22,7 +22,7 @@ if (!isset($_SESSION['institution_id'])) {
   <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
-<body>
+<body class="org-admin-page sidebar-collapsed">
   <header class="top-header">
 
     <img src="../../images/Education and Career Emblem.png" alt="logo" class="logo-image">

@@ -26,7 +26,7 @@ if (!isset($_SESSION['username']) || empty($_SESSION['username']) || !isset($_SE
   <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
-<body>
+<body class="student-page">
   <header class="top-header">
     <img src="../../images/Education and Career Emblem.png" alt="logo" class="logo-image">
 

@@ -167,34 +167,6 @@ body {
   color: #64748b;
 }
 
-@media (max-width: 650px) {
-  body {
-    padding: 15px;
-  }
-
-  .page-heading h2 {
-    font-size: 22px;
-  }
-
-  .universities {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 10px;
-  }
-
-  .studentSearch {
-    max-width: 100%;
-  }
-
-  .students {
-    padding: 15px;
-  }
-
-  .universityHeading {
-    font-size: 17px;
-  }
-}
-
 .edit-button,
 .edit-organization {
   display: inline-block;
@@ -212,126 +184,72 @@ body {
   background: #047857;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1100px) {
+
   .student-container {
-    width: 95%;
-    padding: 20px;
-    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
   }
 
   .page-heading h2 {
-    font-size: 25px;
-  }
-
-  .page-heading p {
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 22px;
   }
 
   .universities {
-    display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    width: 100%;
-  }
-
-  .university-label {
-    font-size: 14px;
-  }
-
-  .studentSearch {
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
   }
 
   .students {
     width: 100%;
-    margin-top: 20px;
-  }
-
-  .universityHeading {
-    font-size: 20px;
+    min-width: 0;
   }
 
   .student-table {
     width: 100%;
+    min-width: 0;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
 
   .student-table table {
-    min-width: 650px;
+    min-width: 850px;
   }
 }
 
-@media screen and (max-width: 480px) {
-  .student-container {
-    width: 100%;
-    margin: 10px auto;
-    padding: 13px;
-    box-sizing: border-box;
+@media screen and (max-width: 600px) {
+
+  html,
+  body {
+    padding: 8px;
+    margin-top: 0;
   }
 
   .page-heading h2 {
-    font-size: 21px;
-  }
-
-  .page-heading p {
-    font-size: 13px;
-    line-height: 1.5;
+    font-size: 20px;
   }
 
   .universities {
-    display: flex;
     flex-direction: column;
     align-items: stretch;
-    gap: 9px;
-    width: 100%;
-  }
-
-  .university-label {
-    font-size: 13px;
+    padding: 14px;
   }
 
   .studentSearch {
     width: 100%;
     max-width: 100%;
-    padding: 11px;
-    font-size: 13px;
-    box-sizing: border-box;
   }
 
   .students {
-    width: 100%;
-    margin-top: 18px;
+    padding: 12px;
   }
 
   .universityHeading {
-    font-size: 17px;
-    line-height: 1.4;
-  }
-
-  .student-table {
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    font-size: 16px;
   }
 
   .student-table table {
-    min-width: 600px;
-  }
-
-  .student-table th,
-  .student-table td {
-    padding: 9px;
-    font-size: 12px;
-  }
-
-  .student-table > p {
-    font-size: 13px;
-    line-height: 1.5;
+    min-width: 850px;
   }
 }
 
@@ -771,7 +689,7 @@ input:focus {
 
 
 @media screen and (max-width: 768px) {
-  .organization-container > h1 {
+  .organization-container>h1 {
     font-size: 23px;
   }
 
@@ -799,7 +717,7 @@ input:focus {
 }
 
 @media screen and (max-width: 480px) {
-  .organization-container > h1 {
+  .organization-container>h1 {
     font-size: 20px;
     margin-bottom: 18px;
   }
@@ -859,7 +777,7 @@ input:focus {
 }
 
 @media screen and (max-width: 375px) {
-  .organization-container > h1 {
+  .organization-container>h1 {
     font-size: 18px;
   }
 
@@ -885,7 +803,7 @@ input:focus {
 }
 
 @media screen and (max-width: 320px) {
-  .organization-container > h1 {
+  .organization-container>h1 {
     font-size: 17px;
   }
 
@@ -1026,7 +944,7 @@ input:focus {
     font-size: 24px;
   }
 
-  .organizations-container > p {
+  .organizations-container>p {
     margin-bottom: 22px;
   }
 
@@ -1049,7 +967,7 @@ input:focus {
     font-size: 21px;
   }
 
-  .organizations-container > p {
+  .organizations-container>p {
     font-size: 13px;
     margin-bottom: 20px;
   }
@@ -1125,7 +1043,7 @@ input:focus {
     font-size: 18px;
   }
 
-  .organizations-container > p {
+  .organizations-container>p {
     font-size: 12px;
   }
 

@@ -630,8 +630,6 @@ body.sidebar-collapsed .top-header {
   box-sizing: border-box;
   justify-content: center;
   gap: 0;
-  /* padding-left: 0;
-  padding-right: 0; */
   padding: 15px 0;
   transform: none;
 }
@@ -748,247 +746,213 @@ body.sidebar-collapsed .top-header {
 
 @media screen and (max-width: 768px) {
 
-  .home-welcome {
-    padding: 25px;
-    gap: 20px;
-  }
-
-  .welcome-text {
-    min-width: 0;
-  }
-
-  .welcome-text h2 {
-    font-size: 23px;
-  }
-
-  .welcome-text p {
-    font-size: 13px;
-  }
-
-  .welcome-icon {
-    width: 60px;
-    height: 60px;
-    font-size: 27px;
-    flex-shrink: 0;
-  }
-
-  #menuToggle {
-    position: relative;
+  .system-admin-page .top-header {
+    height: 65px;
     left: 0;
-    margin-left: -5px;
-    padding: 0;
-    flex-shrink: 0;
-    z-index: 1100;
-    transform: none;
-  }
-
-  .sidebar {
-    width: 150px;
-    min-width: 150px;
-    top: 65px;
-    padding: 20px 10px;
-    overflow-x: hidden;
-    overflow-y: auto;
-    transition: width 0.3s ease, padding 0.3s ease;
-  }
-
-  .sidebar.collapsed {
-    width: 60px;
-    min-width: 60px;
-    padding: 20px 5px;
-  }
-
-  .sidebar:not(.collapsed) .menu-text {
-    display: inline-block;
-    font-size: 14px;
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .sidebar.collapsed .menu-text {
-    display: none;
-  }
-
-  .sidebar .menu {
     width: 100%;
-    min-width: 0;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  .sidebar.collapsed .menu {
-    justify-content: center;
-    gap: 0;
-    padding-left: 0;
-    padding-right: 0;
-  }
-
-  .sidebar.collapsed .menu i {
-    width: 100%;
-    text-align: center;
-    flex-shrink: 0;
-  }
-
-  .main-content {
-    margin-left: 150px;
-    width: calc(100% - 150px);
-  }
-
-  .sidebar.collapsed~.main-content {
-    margin-left: 60px;
-    width: calc(100% - 60px);
-  }
-}
-
-
-@media screen and (max-width: 480px) {
-
-  .home-welcome {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding: 20px 16px;
-    gap: 15px;
-    margin-bottom: 25px;
-  }
-
-  .welcome-text {
-    width: 100%;
-  }
-
-  .welcome-label {
-    font-size: 10px;
-  }
-
-  .welcome-text h2 {
-    font-size: 20px;
-    line-height: 1.4;
-    margin: 8px 0;
-    overflow-wrap: break-word;
-  }
-
-  .welcome-text p {
-    font-size: 12px;
-    line-height: 1.6;
-  }
-
-  .welcome-icon {
-    width: 48px;
-    height: 48px;
-    font-size: 22px;
-    border-radius: 12px;
-  }
-
-  #menuToggle {
-    margin-left: -5px;
-  }
-
-  .sidebar {
-    width: 150px;
-    min-width: 150px;
-    padding: 18px 10px;
-  }
-
-  .sidebar.collapsed {
-    width: 60px;
-    min-width: 60px;
-    padding: 18px 5px;
-  }
-
-  .main-content {
-    margin-left: 150px;
-    width: calc(100% - 150px);
-  }
-
-  .sidebar.collapsed~.main-content {
-    margin-left: 60px;
-    width: calc(100% - 60px);
-  }
-}
-
-
-@media screen and (max-width: 768px) {
-
-  .system-admin-page .dashboard {
-    width: 100%;
-    min-width: 0;
-    margin: 0;
-    padding: 0;
+    padding: 0 10px 0 75px;
+    gap: 8px;
     box-sizing: border-box;
   }
 
   .system-admin-page.sidebar-expanded .top-header {
-    left: 120px;
-    width: calc(100% - 120px);
+    padding-left: 150px;
   }
 
   .system-admin-page.sidebar-collapsed .top-header {
-    left: 60px;
-    width: calc(100% - 60px);
+    padding-left: 75px;
   }
 
-  .system-admin-page .sidebar {
-    width: 120px;
-    top: 75px;
-    padding: 18px 8px;
+  .system-admin-page .logo-image {
+    width: 42px;
+    height: 42px;
+    left: 10px;
   }
 
-  .system-admin-page .sidebar.collapsed {
-    width: 60px;
-  }
-
-  .system-admin-page .main-content,
-  .system-admin-page .sidebar.collapsed~.main-content {
-    width: 100%;
-    margin-left: 0;
-    height: calc(100vh - 75px);
-    min-width: 0;
-    overflow: auto;
-  }
-
-  .system-admin-page #pageFrame {
-    width: 100%;
-    min-width: 100%;
-    height: 100%;
-    border: none;
-    display: block;
-  }
-}
-
-
-@media screen and (max-width: 480px) {
-
-  .system-admin-page .top-header {
-    height: 65px;
-    padding-left: 12px;
-    padding-right: 10px;
-  }
-
-  .system-admin-page .sidebar {
-    top: 65px;
-  }
-
-  .system-admin-page .main-content,
-  .system-admin-page .sidebar.collapsed~.main-content {
-    height: calc(100vh - 65px);
+  .system-admin-page #menuToggle {
+    margin-left: -5px;
+    padding: 5px;
+    font-size: 18px;
   }
 
   .system-admin-page .logo {
     font-size: 14px;
+    min-width: 0;
   }
 
   .system-admin-page .header-actions {
     gap: 8px;
   }
 
+  .system-admin-page .header-actions>.menu {
+    padding: 8px;
+    gap: 0;
+  }
+
   .system-admin-page .profile-avatar {
     width: 35px;
     height: 35px;
+    font-size: 14px;
+  }
+
+  .system-admin-page .profile {
+    display: none;
+  }
+
+  .system-admin-page .dropdown-arrow {
+    margin-left: 3px;
+    flex-shrink: 0;
+  }
+
+  .system-admin-page .sidebar {
+    width: 190px;
+    min-width: 190px;
+    top: 65px;
+    bottom: 0;
+    padding: 12px 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .system-admin-page .sidebar.collapsed {
+    width: 60px;
+    min-width: 60px;
+    padding: 12px 5px;
+  }
+
+  .system-admin-page .aside {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .system-admin-page .sidebar .menu {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 10px;
+    gap: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  .system-admin-page .sidebar .menu-text {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .system-admin-page .sidebar .menu-icon {
+    flex-shrink: 0;
+    width: 18px;
+    text-align: center;
+  }
+
+  .system-admin-page .sidebar.collapsed .menu {
+    justify-content: center;
+    padding: 13px 0;
+    gap: 0;
+    transform: none;
+  }
+
+  .system-admin-page .sidebar.collapsed .menu-text {
+    display: none;
+  }
+
+  .system-admin-page .sidebar.collapsed .menu-icon {
+    width: 100%;
+    text-align: center;
+  }
+
+  .system-admin-page .submenu {
+    padding-left: 10px;
+  }
+
+  .system-admin-page .submenu .menu {
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+
+  .system-admin-page .footer {
+    margin-top: auto;
+    padding-top: 12px;
+    flex-shrink: 0;
+    font-size: 11px;
+  }
+
+  .system-admin-page .main-content {
+    margin-left: 190px;
+    width: calc(100% - 190px);
+    height: calc(100vh - 65px);
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .system-admin-page .sidebar.collapsed~.main-content {
+    margin-left: 60px;
+    width: calc(100% - 60px);
+  }
+
+  .system-admin-page #pageFrame {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
   }
 }
 
+@media screen and (max-width: 480px) {
 
+  .system-admin-page .top-header {
+    padding-right: 8px;
+    gap: 5px;
+  }
+
+  .system-admin-page .logo {
+    font-size: 12px;
+  }
+
+  .system-admin-page .header-actions {
+    gap: 5px;
+  }
+
+  .system-admin-page .profile-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .system-admin-page .sidebar {
+    width: 180px;
+    min-width: 180px;
+  }
+
+  .system-admin-page .sidebar.collapsed {
+    width: 60px;
+    min-width: 60px;
+  }
+
+  .system-admin-page .main-content {
+    margin-left: 190px;
+    width: calc(100% - 190px);
+    height: calc(100vh - 65px);
+    min-width: 0;
+    overflow: auto;
+  }
+
+  .system-admin-page .sidebar.collapsed~.main-content {
+    margin-left: 60px;
+    width: calc(100% - 60px);
+  }
+
+  .system-admin-page #pageFrame {
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    display: block;
+    border: none;
+  }
+}
 
 
 /*complaints*/
@@ -1932,288 +1896,6 @@ body.sidebar-collapsed .top-header {
   font-size: 13px;
   font-weight: 600;
   line-height: 1.5;
-}
-
-
-
-/* =========================================
-   TABLETS AND MOBILE DEVICES
-========================================= */
-
-@media screen and (max-width: 768px) {
-
-  /* TOP HEADER */
-  .top-header {
-    position: fixed;
-    top: 0;
-    height: 65px;
-    padding: 0 12px !important;
-    box-sizing: border-box;
-    transition: left 0.3s ease, width 0.3s ease;
-    z-index: 1200;
-  }
-
-  body.sidebar-expanded .top-header {
-    left: 120px !important;
-    width: calc(100% - 120px) !important;
-  }
-
-  body.sidebar-collapsed .top-header {
-    left: 60px !important;
-    width: calc(100% - 60px) !important;
-  }
-
-  .logo-image {
-    display: none;
-  }
-
-  #menuToggle {
-    margin: 0;
-    padding: 5px;
-    flex-shrink: 0;
-  }
-
-  .header-actions {
-    gap: 10px;
-    margin-left: auto;
-  }
-
-  .logo {
-    font-size: 15px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .profile-avatar {
-    width: 36px;
-    height: 36px;
-  }
-
-
-  /* SIDEBAR */
-  .sidebar {
-    position: fixed;
-    top: 65px;
-    left: 0;
-    bottom: 0;
-    width: 120px;
-    padding: 18px 10px;
-    z-index: 1100;
-    transition: width 0.3s ease;
-    overflow-x: hidden;
-  }
-
-  .sidebar.collapsed {
-    width: 60px;
-    padding-left: 8px;
-    padding-right: 8px;
-  }
-
-
-  /* MAIN CONTENT */
-  .main-content,
-  .sidebar.collapsed~.main-content {
-    position: relative;
-    width: 100% !important;
-    margin-left: 0 !important;
-    margin-top: 65px;
-    height: calc(100vh - 65px);
-    min-width: 0;
-    overflow: auto;
-    box-sizing: border-box;
-  }
-
-  .main-content iframe {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border: none;
-  }
-}
-
-
-/* =========================================
-   MOBILE PHONES
-========================================= */
-
-@media screen and (max-width: 480px) {
-
-  .top-header {
-    height: 60px;
-  }
-
-  body.sidebar-expanded .top-header {
-    left: 120px !important;
-    width: calc(100% - 120px) !important;
-  }
-
-  body.sidebar-collapsed .top-header {
-    left: 60px !important;
-    width: calc(100% - 60px) !important;
-  }
-
-  .sidebar {
-    top: 60px;
-    width: 120px;
-  }
-
-  .sidebar.collapsed {
-    width: 60px;
-  }
-
-  .main-content,
-  .sidebar.collapsed~.main-content {
-    margin-top: 60px;
-    height: calc(100vh - 60px);
-  }
-
-  .header-actions {
-    gap: 6px;
-  }
-
-  .logo {
-    font-size: 13px;
-  }
-
-  .profile-avatar {
-    width: 32px;
-    height: 32px;
-    font-size: 13px;
-  }
-}
-
-
-
-/* =========================================
-   STUDENT DASHBOARD RESPONSIVENESS
-========================================= */
-
-@media screen and (max-width: 768px) {
-
-  .home-dashboard {
-    width: 100%;
-    max-width: 100%;
-    padding: 18px 12px;
-    box-sizing: border-box;
-  }
-
-  /* Welcome section */
-  .home-welcome {
-    width: 100%;
-    padding: 22px 18px;
-  }
-
-  .home-welcome h2 {
-    font-size: 21px;
-  }
-
-  /* Statistics: TWO CARDS PER ROW */
-  .home-stats {
-    display: grid !important;
-    width: 100%;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px;
-  }
-
-  .home-stat-card {
-    width: 100%;
-    min-width: 0;
-    padding: 16px 12px;
-    box-sizing: border-box;
-  }
-
-  .home-stat-details {
-    min-width: 0;
-  }
-
-  .home-stat-details h3 {
-    font-size: 13px;
-    word-break: normal;
-    overflow-wrap: break-word;
-  }
-
-  .home-stat-details h2 {
-    font-size: 23px;
-  }
-
-  /* Information panels: STACKED */
-  .home-information-grid {
-    display: grid !important;
-    width: 100%;
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 18px;
-  }
-
-  .home-information-card,
-  .countdown-container {
-    width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-  }
-}
-
-
-/* =========================================
-   SMALL PHONES
-========================================= */
-
-@media screen and (max-width: 480px) {
-
-  .home-dashboard {
-    padding: 14px 9px;
-  }
-
-  .home-welcome {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 20px 15px;
-  }
-
-  .home-welcome h2 {
-    font-size: 19px;
-  }
-
-  /* Maintain TWO columns */
-  .home-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 9px;
-  }
-
-  .home-stat-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    padding: 14px 10px;
-  }
-
-  .home-stat-details h3 {
-    font-size: 12px;
-  }
-
-  .home-stat-details h2 {
-    font-size: 21px;
-  }
-
-  .home-information-card {
-    padding: 16px 13px;
-  }
-
-  .countdown-container {
-    padding: 18px 11px;
-  }
-
-  .countdown {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 6px;
-  }
-
-  .time-box {
-    padding: 12px 3px;
-  }
-
-  .time-box span {
-    font-size: 20px;
-  }
 }
 
 
