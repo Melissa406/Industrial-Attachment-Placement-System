@@ -34,6 +34,75 @@ function createAccount() {
 
 createAccount();
 
+function passwordStrengthChecker() {
+
+  const passwordInput = document.getElementById("original-password");
+  const strengthProgress = document.getElementById("strength-progress");
+  const strengthText = document.getElementById("strength-text");
+
+  if (!passwordInput || !strengthProgress || !strengthText) {
+    return;
+  }
+
+  const rules = {
+    "require-length": password => password.length >= 8,
+    "require-uppercase": password => /[A-Z]/.test(password),
+    "require-lowercase": password => /[a-z]/.test(password),
+    "require-number": password => /[0-9]/.test(password),
+    "require-special": password => /[^A-Za-z0-9\s]/.test(password)
+  };
+
+  passwordInput.addEventListener("input", function () {
+
+    const password = passwordInput.value;
+    let score = 0;
+
+    for (const rule in rules) {
+
+      const passed = rules[rule](password);
+      const requirement = document.getElementById(rule);
+
+      if (requirement) {
+        requirement.classList.toggle("valid", passed);
+      }
+
+      if (passed) {
+        score++;
+      }
+    }
+
+    strengthProgress.style.width = (score * 20) + "%";
+
+    if (password.length === 0) {
+
+      strengthText.textContent = "Password strength: Not entered";
+      strengthProgress.style.background = "#e2e8f0";
+      strengthText.style.color = "#64748b";
+
+    } else if (score <= 2) {
+
+      strengthText.textContent = "Password strength: Weak";
+      strengthProgress.style.background = "#dc2626";
+      strengthText.style.color = "#dc2626";
+
+    } else if (score <= 4) {
+
+      strengthText.textContent = "Password strength: Medium";
+      strengthProgress.style.background = "#f59e0b";
+      strengthText.style.color = "#d97706";
+
+    } else {
+
+      strengthText.textContent = "Password strength: Strong";
+      strengthProgress.style.background = "#16a34a";
+      strengthText.style.color = "#15803d";
+    }
+
+  });
+}
+
+passwordStrengthChecker();
+
 function login() {
 
   const passwordCover = document.querySelector(".password-cover");
@@ -466,6 +535,21 @@ function validateSignup() {
 
   if (originalPassword === "") {
     return showError("Enter your password.", "original-password");
+  }
+
+  const passwordRequirements = [
+    originalPassword.length >= 8,
+    /[A-Z]/.test(originalPassword),
+    /[a-z]/.test(originalPassword),
+    /[0-9]/.test(originalPassword),
+    /[^A-Za-z0-9\s]/.test(originalPassword)
+  ];
+
+  if (!passwordRequirements.every(Boolean)) {
+    return showError(
+      "Password must contain at least 8 characters, uppercase, lowercase, number and special character.",
+      "original-password"
+    );
   }
 
   if (confirmPassword === "") {

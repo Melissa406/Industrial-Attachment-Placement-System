@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Account Creation</title>
-  <link rel="stylesheet" href="../../styles/login.css" type="text/css">
+  <link rel="stylesheet" href="../../styles/signup.css" type="text/css">
   <link rel="icon" href="../../images/Education and Career Emblem.png" type="image/png">
 </head>
 
@@ -48,6 +48,26 @@
           </div>
           <div class="error" id="original-password-error"></div>
 
+          <div class="password-checker">
+
+            <div class="strength-bar">
+              <div id="strength-progress"></div>
+            </div>
+
+            <p id="strength-text">Password strength: Not entered</p>
+
+            <p class="requirements-heading">Your password must contain:</p>
+
+            <ul class="password-requirements">
+              <li id="require-length">At least 8 characters</li>
+              <li id="require-uppercase">At least one uppercase letter</li>
+              <li id="require-lowercase">At least one lowercase letter</li>
+              <li id="require-number">At least one number</li>
+              <li id="require-special">At least one special character</li>
+            </ul>
+
+          </div>
+
           <div class="password-container">
             <label for="confirmPassword">Confirm Password: </label>
             <input type="password" id="confirmPassword" name="confirmPassword" class="password">
@@ -60,6 +80,7 @@
                 alt="Show password">
             </span>
           </div>
+
           <div class="error" id="confirmPassword-error"></div>
 
           <label for="firstName">First Name:</label>
@@ -72,7 +93,7 @@
 
         </div>
 
-        <button type="submit" class="login-button">Sign Up</button>
+        <button type="submit" class="signup-button">Sign Up</button>
 
         <p class="login">
           Already have an account? <a href="login.html">Login</a>
