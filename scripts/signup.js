@@ -486,6 +486,8 @@ function showError(message, fieldId) {
     field.focus();
   }
 
+  return false;
+
 }
 
 
@@ -569,6 +571,8 @@ function validateSignup() {
     return showError("Enter your surname.", "surname");
 
   }
+
+  return true;
 
 }
 clearError();

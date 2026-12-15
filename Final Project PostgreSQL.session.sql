@@ -222,5 +222,5 @@ ALTER TABLE applications
 ADD CONSTRAINT fk_applications_university
 FOREIGN KEY(university_id) REFERENCES universities(university_id);
 */
-
-SELECT * FROM institutions;
+DELETE FROM applicant_signup
+WHERE username = "sharon134@gmail.com";
